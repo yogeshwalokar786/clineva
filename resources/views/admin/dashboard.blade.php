@@ -67,7 +67,7 @@
 
     <!-- Main Two Column Grid -->
     <div class="dashboard-split">
-        <!-- Left: Applications & Services Catalog -->
+        <!-- Left: Applications & Inquiries -->
         <div>
             <!-- Recent Candidate Applications -->
             <div class="content-card" style="margin-bottom: 24px;">
@@ -142,7 +142,7 @@
             </div>
 
             <!-- Recent Contact Inquiries -->
-            <div class="content-card" style="margin-bottom: 24px;">
+            <div class="content-card">
                 <div class="card-head">
                     <div class="card-head-title">Recent Contact Inquiries</div>
                     <div style="display: flex; gap: 8px;">
@@ -211,91 +211,10 @@
                     </table>
                 </div>
             </div>
-
-            <!-- Services Catalog Overview -->
-            <div class="content-card">
-                <div class="card-head">
-                    <div class="card-head-title">Clineva Services Catalog</div>
-                    <span class="card-head-badge">{{ count($allServices) }} Active Capabilities</span>
-                </div>
-            <div class="table-responsive">
-                <table class="admin-table">
-                    <thead>
-                        <tr>
-                            <th>Capability</th>
-                            <th>Division</th>
-                            <th>Action</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        @foreach($allServices as $slug => $service)
-                            <tr>
-                                <td>
-                                    <div class="service-cell">
-                                        <div class="service-cell-icon">
-                                            <i class="{{ $service['icon'] ?? 'icon-check' }}"></i>
-                                        </div>
-                                        <div>
-                                            <div class="service-cell-title">{{ $service['title'] }}</div>
-                                            <div style="font-size: 12px; color: var(--text-muted);">{{ $service['slug'] }}</div>
-                                        </div>
-                                    </div>
-                                </td>
-                                <td>
-                                    @if($service['category'] === 'clinical-trials')
-                                        <span class="badge-category badge-clinical">Clinical Trials</span>
-                                    @elseif($service['category'] === 'babe-services')
-                                        <span class="badge-category badge-babe">BA/BE Services</span>
-                                    @else
-                                        <span class="badge-category badge-medico">Medico-Marketing</span>
-                                    @endif
-                                </td>
-                                <td>
-                                    <a href="{{ route('services.details', ['service' => $service['slug']]) }}" target="_blank" class="btn-action-view">
-                                        <span>View Live</span>
-                                        <i class="icon-arrow-right" style="font-size: 11px;"></i>
-                                    </a>
-                                </td>
-                            </tr>
-                        @endforeach
-                    </tbody>
-                </table>
-            </div>
-        </div>
         </div>
 
-        <!-- Right: System Info & Administrators -->
+        <!-- Right: Administrators -->
         <div>
-            <!-- System Status -->
-            <div class="content-card">
-                <div class="card-head">
-                    <div class="card-head-title">System Information</div>
-                    <span class="badge-category badge-clinical">Production Ready</span>
-                </div>
-                <div class="system-list">
-                    <div class="system-item">
-                        <span class="system-label">Framework</span>
-                        <span class="system-val">Laravel {{ $systemInfo['laravel_version'] }}</span>
-                    </div>
-                    <div class="system-item">
-                        <span class="system-label">PHP Runtime</span>
-                        <span class="system-val">{{ $systemInfo['php_version'] }}</span>
-                    </div>
-                    <div class="system-item">
-                        <span class="system-label">Database Driver</span>
-                        <span class="system-val" style="text-transform: uppercase;">{{ $systemInfo['db_driver'] }}</span>
-                    </div>
-                    <div class="system-item">
-                        <span class="system-label">Environment</span>
-                        <span class="system-val" style="text-transform: capitalize;">{{ $systemInfo['environment'] }}</span>
-                    </div>
-                    <div class="system-item">
-                        <span class="system-label">Server Time</span>
-                        <span class="system-val">{{ $systemInfo['server_time'] }}</span>
-                    </div>
-                </div>
-            </div>
-
             <!-- Administrators -->
             <div class="content-card">
                 <div class="card-head">
