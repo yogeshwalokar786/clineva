@@ -683,6 +683,70 @@
 
                         <!-- Client & Sponsor Testimonials (Scrollable Modern Carousel - No Video / No Image) -->
             <section class="section-testimonials h-1 tf-spacing-3" style="background: #F8FAFC; overflow: hidden;">
+                <style>
+                    .testi-nav-btn {
+                        width: 48px;
+                        height: 48px;
+                        border-radius: 50%;
+                        border: 1.5px solid #CBD5E1 !important;
+                        background: #FFFFFF !important;
+                        color: #0A1C32 !important;
+                        display: inline-flex !important;
+                        align-items: center !important;
+                        justify-content: center !important;
+                        cursor: pointer !important;
+                        transition: all 0.25s ease !important;
+                        box-shadow: 0 2px 8px rgba(10, 28, 50, 0.06);
+                        padding: 0;
+                        outline: none;
+                        user-select: none;
+                        -webkit-user-select: none;
+                        position: relative;
+                        z-index: 2;
+                    }
+                    .testi-nav-btn svg {
+                        width: 20px;
+                        height: 20px;
+                        color: #0A1C32 !important;
+                        stroke: #0A1C32 !important;
+                        transition: stroke 0.2s ease, transform 0.2s ease;
+                        display: block;
+                    }
+                    .testi-nav-btn:hover {
+                        background: #0077C8 !important;
+                        border-color: #0077C8 !important;
+                        box-shadow: 0 6px 18px rgba(0, 119, 200, 0.32) !important;
+                        transform: translateY(-2px);
+                    }
+                    .testi-nav-btn:hover svg {
+                        color: #FFFFFF !important;
+                        stroke: #FFFFFF !important;
+                    }
+                    .testi-nav-btn:active {
+                        transform: scale(0.95);
+                    }
+                    .testi-nav-btn.swiper-button-disabled {
+                        opacity: 0.35;
+                        cursor: not-allowed !important;
+                        pointer-events: none;
+                        box-shadow: none;
+                        transform: none !important;
+                    }
+                    .sw-pagination-testi .swiper-pagination-bullet {
+                        width: 10px;
+                        height: 10px;
+                        background: #94A3B8;
+                        opacity: 0.5;
+                        transition: all 0.25s ease;
+                        margin: 0 4px;
+                    }
+                    .sw-pagination-testi .swiper-pagination-bullet-active {
+                        width: 28px;
+                        border-radius: 6px;
+                        background: #0077C8 !important;
+                        opacity: 1;
+                    }
+                </style>
                 <div class="tf-container">
                     <div class="row align-items-end justify-content-between mb-50 g-30">
                         <div class="col-lg-8">
@@ -700,11 +764,15 @@
                             </div>
                         </div>
                         <div class="col-lg-4 text-lg-end d-flex justify-content-lg-end align-items-center gap-2">
-                            <button type="button" class="testi-prev arrow-btn style-border" style="width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid #CBD5E1; background: #FFFFFF; color: #0A1C32; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.25s ease;" aria-label="Previous Testimonial">
-                                <i class="icon-arrow-left"></i>
+                            <button type="button" class="testi-nav-btn testi-prev" aria-label="Previous Testimonial">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                                </svg>
                             </button>
-                            <button type="button" class="testi-next arrow-btn style-border" style="width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid #CBD5E1; background: #FFFFFF; color: #0A1C32; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.25s ease;" aria-label="Next Testimonial">
-                                <i class="icon-arrow-right"></i>
+                            <button type="button" class="testi-nav-btn testi-next" aria-label="Next Testimonial">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                                </svg>
                             </button>
                         </div>
                     </div>

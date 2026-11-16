@@ -15664,4 +15664,58 @@ a.mapboxgl-ctrl-logo {
   }
 }
 
+.testi-nav-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1.5px solid #CBD5E1 !important;
+  background: #FFFFFF !important;
+  color: #0A1C32 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer !important;
+  transition: all 0.25s ease !important;
+  box-shadow: 0 2px 8px rgba(10, 28, 50, 0.06);
+  padding: 0;
+  outline: none;
+  user-select: none;
+  -webkit-user-select: none;
+  position: relative;
+  z-index: 2;
+}
+
+.testi-nav-btn svg {
+  width: 20px;
+  height: 20px;
+  color: #0A1C32 !important;
+  stroke: #0A1C32 !important;
+  transition: stroke 0.2s ease, transform 0.2s ease;
+  display: block;
+}
+
+.testi-nav-btn:hover {
+  background: #0077C8 !important;
+  border-color: #0077C8 !important;
+  box-shadow: 0 6px 18px rgba(0, 119, 200, 0.32) !important;
+  transform: translateY(-2px);
+}
+
+.testi-nav-btn:hover svg {
+  color: #FFFFFF !important;
+  stroke: #FFFFFF !important;
+}
+
+.testi-nav-btn:active {
+  transform: scale(0.95);
+}
+
+.testi-nav-btn.swiper-button-disabled {
+  opacity: 0.35;
+  cursor: not-allowed !important;
+  pointer-events: none;
+  box-shadow: none;
+  transform: none !important;
+}
+
 /*# sourceMappingURL=styles.css.map */
