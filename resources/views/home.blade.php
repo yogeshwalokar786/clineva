@@ -681,274 +681,224 @@
                 </div>
             </section>
 
-            <section class="section-testimonials h-1 tf-spacing-3">
+                        <!-- Client & Sponsor Testimonials (Clean Modern Grid - No Video / No Image) -->
+            <section class="section-testimonials h-1 tf-spacing-3" style="background: #F8FAFC;">
                 <div class="tf-container">
                     <div class="row">
                         <div class="col-12">
-                            <div class="heading-section mb-70 text-center">
-                                <h6 class="sub-title mb-10 text-anime">
-                                    Our Testimonials
-                                </h6>
+                            <div class="heading-section mb-60 text-center">
+                                <div class="services-cat-badge" style="display: inline-flex; align-items: center; gap: 8px; padding: 5px 16px; background: rgba(0, 119, 200, 0.08); color: var(--primary); border-radius: 999px; font-size: 13px; font-weight: 700; margin-bottom: 12px;">
+                                    <i class="icon-star" style="color: #F59E0B;"></i>
+                                    <span>Sponsor &amp; Investigator Endorsements</span>
+                                </div>
                                 <h2 class="title text-anime">
-                                    Your Health, Our Commitment
-                                    <br>Hear from Our Patients
+                                    Trusted by Global Clinical Sponsors &amp; Innovators
                                 </h2>
+                                <p class="desc" style="max-width: 680px; margin: 12px auto 0; color: #64748B; font-size: 15px;">
+                                    Industry feedback on Clineva's protocol execution speed, regulatory audit readiness, and bioanalytical PK/PD data integrity.
+                                </p>
                             </div>
                         </div>
                     </div>
                 </div>
+
                 <div class="tf-container">
                     <div class="row rg-30">
-                        <div class="col-md-4 col-sm-6">
-                            <div class="testimonials-item style-video">
-                                <div class="image">
-                                    <img src="{{ asset('image/testimonials-item/testimonial-video.jpg') }}" data-src="{{ asset('image/testimonials-item/testimonial-video.jpg') }}" alt="" class="lazyload">
-                                </div>
-                                <div class="testimonials-content px-mobile-md">
-                                    <a href="https://www.youtube.com/watch?v=XHOmBV4js_E" class="popup-youtube">
-                                        <div class="icon">
-                                            <i class="icon-play color-red"></i>
+                        <!-- Testimonial Card 1 -->
+                        <div class="col-lg-4 col-md-6">
+                            <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 36px 30px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
+                                <div>
+                                    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px;">
+                                        <div class="rating flex" style="gap: 3px;">
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
                                         </div>
-                                    </a>
-                                    <div class="user-testimonials flex align-items-end">
-                                        <h5 class="name-user"><a href="#">Bill M. Ramirez,</a></h5>
-                                        <a href="#" class="position">Managing Director</a>
+                                        <span style="font-size: 11px; font-weight: 700; background: #ECFDF5; color: #059669; padding: 3px 9px; border-radius: 999px;">
+                                            Phase II Oncology
+                                        </span>
+                                    </div>
+                                    <h4 style="font-size: 18px; font-weight: 700; color: #0A1C32; margin-bottom: 12px; line-height: 1.4;">
+                                        &ldquo;Flawless Protocol Execution &amp; High-Speed SDV&rdquo;
+                                    </h4>
+                                    <p style="font-size: 14.5px; line-height: 1.7; color: #475569; margin-bottom: 24px;">
+                                        Clineva managed our Phase II multi-center clinical trial with exceptional precision. Site initiation was completed 3 weeks ahead of schedule, with real-time SDV and query resolution exceeding global audit benchmarks.
+                                    </p>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 14px; padding-top: 20px; border-top: 1px solid #F1F5F9;">
+                                    <div style="width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #0077C8, #005FA3); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; flex-shrink: 0;">
+                                        RV
+                                    </div>
+                                    <div>
+                                        <div style="font-size: 15px; font-weight: 700; color: #0A1C32;">Dr. Rajesh Varma</div>
+                                        <div style="font-size: 12px; color: #64748B;">VP, Clinical Operations &bull; Global BioPharma</div>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-md-8 col-sm-6">
-                            <div class="swiper tf-swiper sw-testimonials" data-swiper='{
-                                "slidesPerView": 1,
-                                "spaceBetween": 30,
-                                "autoHeight": false,
-                                "speed" : 800,
-                                "navigation": {
-                                    "clickable": true,
-                                    "nextEl": ".testimonials-next",
-                                    "prevEl": ".testimonials-prev"
-                                },  
-                                "pagination": { "el": ".sw-pagination-testimonials", "clickable": true },
-                                "breakpoints": {
-                                    "992": { "slidesPerView": 2, "slidesPerGroup": 1}
-                                    }
-                                }'>
-                                <div class="swiper-wrapper">
-                                    <div class="swiper-slide">
-                                        <div class="testimonials-item px-mobile-md style-1">
-                                            <div class="rating flex">
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                            </div>
-                                            <h4 class="title lh-35">
-                                                <a href="#">"Exceptional Care and Compassion"</a>
-                                            </h4>
-                                            <h6 class="desc lh-32">
-                                                “The doctors and nurses at provided me with outstanding care. From the moment walked
-                                                care expertise and kindness."
-                                            </h6>
-                                            <div class="icon">
-                                                <i class="icon-groud-chat"></i>
-                                            </div>
-                                            <div class="user-testimonials flex align-items-end">
-                                                <h5 class="name-user"><a href="#">Nicolas M. Baldwin,</a></h5>
-                                                <a href="#" class="position">Businessman</a>
-                                            </div>
-                                        </div>
-                                    </div>
 
-                                    <div class="swiper-slide">
-                                        <div class="testimonials-item px-mobile-md style-1">
-                                            <div class="rating flex">
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                            </div>
-                                            <h4 class="title lh-35">
-                                                <a href="#">"Professional & Attentive Medical Staff"</a>
-                                            </h4>
-                                            <h6 class="desc lh-32">
-                                                "I am incredibly grateful for
-                                                the team at They listened my concerns, explained treatment plan clearly, and ensured!"
-                                            </h6>
-                                            <div class="icon">
-                                                <i class="icon-groud-chat"></i>
-                                            </div>
-                                            <div class="user-testimonials flex align-items-end">
-                                                <h5 class="name-user"><a href="#">Michael L. Russell,</a></h5>
-                                                <a href="#" class="position">CEO & Founder</a>
-                                            </div>
+                        <!-- Testimonial Card 2 -->
+                        <div class="col-lg-4 col-md-6">
+                            <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 36px 30px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
+                                <div>
+                                    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px;">
+                                        <div class="rating flex" style="gap: 3px;">
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
                                         </div>
+                                        <span style="font-size: 11px; font-weight: 700; background: #EFF6FF; color: #1D4ED8; padding: 3px 9px; border-radius: 999px;">
+                                            CDSCO &amp; GCP Audit
+                                        </span>
                                     </div>
-
-                                    <div class="swiper-slide">
-                                        <div class="testimonials-item px-mobile-md style-1">
-                                            <div class="rating flex">
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                            </div>
-                                            <h4 class="title lh-35">
-                                                <a href="#">"Exceptional Care and Compassion"</a>
-                                            </h4>
-                                            <h6 class="desc lh-32">
-                                                “The doctors and nurses at provided me with outstanding care. From the moment walked
-                                                care expertise and kindness."
-                                            </h6>
-                                            <div class="icon">
-                                                <i class="icon-groud-chat"></i>
-                                            </div>
-                                            <div class="user-testimonials flex align-items-end">
-                                                <h5 class="name-user"><a href="#">Nicolas M. Baldwin,</a></h5>
-                                                <a href="#" class="position">Businessman</a>
-                                            </div>
-                                        </div>
+                                    <h4 style="font-size: 18px; font-weight: 700; color: #0A1C32; margin-bottom: 12px; line-height: 1.4;">
+                                        &ldquo;Uncompromising Quality &amp; Regulatory Intelligence&rdquo;
+                                    </h4>
+                                    <p style="font-size: 14.5px; line-height: 1.7; color: #475569; margin-bottom: 24px;">
+                                        The regulatory intelligence and GCP compliance standards demonstrated by Clineva were exemplary. Their inspection-ready TMF architecture and zero-critical-finding audits gave our executive committee complete confidence.
+                                    </p>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 14px; padding-top: 20px; border-top: 1px solid #F1F5F9;">
+                                    <div style="width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #0EA5E9, #0284C7); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; flex-shrink: 0;">
+                                        EM
                                     </div>
-
-                                    <div class="swiper-slide">
-                                        <div class="testimonials-item px-mobile-md style-1">
-                                            <div class="rating flex">
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                                <i class="icon-star"></i>
-                                            </div>
-                                            <h4 class="title lh-35">
-                                                <a href="#">"Exceptional Care and Compassion"</a>
-                                            </h4>
-                                            <h6 class="desc lh-32">
-                                                “The doctors and nurses at provided me with outstanding care. From the moment walked
-                                                care expertise and kindness."
-                                            </h6>
-                                            <div class="icon">
-                                                <i class="icon-groud-chat"></i>
-                                            </div>
-                                            <div class="user-testimonials flex align-items-end">
-                                                <h5 class="name-user"><a href="#">Nicolas M. Baldwin,</a></h5>
-                                                <a href="#" class="position">Businessman</a>
-                                            </div>
-                                        </div>
+                                    <div>
+                                        <div style="font-size: 15px; font-weight: 700; color: #0A1C32;">Elena Martinez</div>
+                                        <div style="font-size: 12px; color: #64748B;">Head of Regulatory Affairs &bull; European Sponsor</div>
                                     </div>
                                 </div>
                             </div>
-                            <div class="sw-pagination-testimonials sw-pagination d-sm-none mt-15 justify-content-center"></div>
+                        </div>
+
+                        <!-- Testimonial Card 3 -->
+                        <div class="col-lg-4 col-md-6">
+                            <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 36px 30px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
+                                <div>
+                                    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px;">
+                                        <div class="rating flex" style="gap: 3px;">
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                        </div>
+                                        <span style="font-size: 11px; font-weight: 700; background: #FAF5FF; color: #7E22CE; padding: 3px 9px; border-radius: 999px;">
+                                            BA/BE &amp; PK Assays
+                                        </span>
+                                    </div>
+                                    <h4 style="font-size: 18px; font-weight: 700; color: #0A1C32; margin-bottom: 12px; line-height: 1.4;">
+                                        &ldquo;High-Throughput LC-MS/MS Bioanalysis on Schedule&rdquo;
+                                    </h4>
+                                    <p style="font-size: 14.5px; line-height: 1.7; color: #475569; margin-bottom: 24px;">
+                                        Our complex generic BA/BE program required sensitive bioanalytical assay validation with rapid turnaround. Clineva's method development, sample throughput, and statistical PK reporting were world-class and delivered on time.
+                                    </p>
+                                </div>
+                                <div style="display: flex; align-items: center; gap: 14px; padding-top: 20px; border-top: 1px solid #F1F5F9;">
+                                    <div style="width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #6366F1, #4F46E5); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; flex-shrink: 0;">
+                                        AK
+                                    </div>
+                                    <div>
+                                        <div style="font-size: 15px; font-weight: 700; color: #0A1C32;">Dr. Arun Kulkarni</div>
+                                        <div style="font-size: 12px; color: #64748B;">Director, Clinical Pharmacology &bull; Novasyn Labs</div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- Dynamic Sponsor Consultation CTA with Location & Map Widget -->
-            @include('components.cta-section')
-
+            @if(isset($latestBlogs) && $latestBlogs->isNotEmpty())
+            <!-- Knowledge Hub & Research / Our Blogs (Dynamic from DB - Auto-hides if empty) -->
             <section class="section-blog h-1 tf-spacing-2">
                 <div class="tf-container">
                     <div class="heading-section mb-50 text-center">
                         <div class="services-cat-badge" style="display: inline-flex; align-items: center; gap: 8px; padding: 5px 16px; background: #E6F4F6; color: var(--primary); border-radius: 999px; font-size: 13px; font-weight: 700; margin-bottom: 12px;">
-                            <i class="icon-atom-simple"></i>
-                            <span>Knowledge Hub & Research Insights</span>
+                            <i class="icon-file-word"></i>
+                            <span>Our Blogs</span>
                         </div>
                         <h2 class="title text-anime">
-                            Clinical Perspectives & Regulatory Intelligence
+                            Knowledge Hub &amp; Research Insights
                         </h2>
-                        <p class="desc mx-auto" style="max-width: 680px; font-size: 16px; color: var(--color-paragraph); margin-top: 10px;">
-                            Stay abreast of evolving GCP regulations, biostatistical methodologies, and BA/BE trial strategies curated by Clineva's clinical scientists.
+                        <p class="desc" style="max-width: 650px; margin: 10px auto 0; color: #64748B; font-size: 15.5px;">
+                            Authoritative whitepapers, protocol methodologies, CDSCO regulatory advisories, and bioanalytical PK/PD insights from Clineva scientific experts.
                         </p>
                     </div>
                 </div>
                 <div class="tf-container">
                     <div class="row rg-30">
-                        <div class="col-lg-6">
+                        @php
+                            $primaryBlog = $latestBlogs->first();
+                            $sideBlogs = $latestBlogs->slice(1, 3);
+                        @endphp
+
+                        @if($primaryBlog)
+                        <div class="{{ $sideBlogs->isNotEmpty() ? 'col-lg-6' : 'col-lg-8 mx-auto' }}">
                             <div class="tf-post-grid style-absolute">
-                                <a href="{{ route('blog.details', ['slug' => 'ich-gcp-e6-r3-modernization-clinical-trials']) }}" class="image">
-                                    <img src="{{ asset('image/blog/tf-post-absolute-1.jpg') }}" data-src="{{ asset('image/blog/tf-post-absolute-1.jpg') }}" alt="ICH GCP E6 R3 Modernization">
+                                <a href="{{ route('blog.details', ['slug' => $primaryBlog->slug]) }}" class="image">
+                                    <img src="{{ $primaryBlog->featured_image ?: asset('image/blog/tf-post-absolute-1.jpg') }}" alt="{{ $primaryBlog->title }}">
                                 </a>
                                 <div class="tf-grid-post-content px-mobile-sm">
-                                    <a href="{{ route('blog.details', ['slug' => 'ich-gcp-e6-r3-modernization-clinical-trials']) }}" class="title-post">
-                                        ICH GCP E6 (R3) Modernization: How Global Sponsors Are Structuring Agile, Risk-Based Clinical Trials
+                                    <a href="{{ route('blog.details', ['slug' => $primaryBlog->slug]) }}" class="title-post">
+                                        {{ $primaryBlog->title }}
                                     </a>
                                     <ul class="post-metas style-2 flex-wrap">
-                                        <li class="metas-item"><a href="{{ route('blog', ['category' => 'regulatory-gcp']) }}">Regulatory & GCP</a></li>
-                                        <li class="metas-item"><span>12 Nov 2026</span></li>
-                                        <li class="metas-item"><span>7 min read</span></li>
+                                        @if($primaryBlog->category_name)
+                                            <li class="metas-item"><a href="{{ route('blog', ['category' => $primaryBlog->category]) }}">{{ $primaryBlog->category_name }}</a></li>
+                                        @endif
+                                        <li class="metas-item"><span>{{ $primaryBlog->published_at ? $primaryBlog->published_at->format('d M Y') : $primaryBlog->created_at->format('d M Y') }}</span></li>
+                                        <li class="metas-item"><span>{{ $primaryBlog->read_time ?: '5 min read' }}</span></li>
                                     </ul>
                                 </div>
                             </div>
                         </div>
+                        @endif
+
+                        @if($sideBlogs->isNotEmpty())
                         <div class="col-lg-6">
                             <div class="list-post">
+                                @foreach($sideBlogs as $blog)
                                 <div class="tf-post-list style-small small-2 hover-img">
-                                    <a href="{{ route('blog.details', ['slug' => 'navigating-usfda-ema-bioequivalence-complex-generics']) }}" class="image">
-                                        <img src="{{ asset('image/blog/tf-port-grid-1.jpg') }}" data-src="{{ asset('image/blog/tf-port-grid-1.jpg') }}" alt="Bioequivalence Generics" class="lazyload">
+                                    <a href="{{ route('blog.details', ['slug' => $blog->slug]) }}" class="image">
+                                        <img src="{{ $blog->featured_image ?: asset('image/blog/tf-port-grid-1.jpg') }}" alt="{{ $blog->title }}" class="lazyload">
                                     </a>
                                     <div class="post-content px-mobile-sm">
                                         <h5>
-                                            <a href="{{ route('blog.details', ['slug' => 'navigating-usfda-ema-bioequivalence-complex-generics']) }}" class="name-post">
-                                                Navigating USFDA & EMA Bioequivalence Guidelines for Complex Generics
+                                            <a href="{{ route('blog.details', ['slug' => $blog->slug]) }}" class="name-post">
+                                                {{ $blog->title }}
                                             </a>
                                         </h5>
                                         <ul class="post-metas style-2">
-                                            <li class="metas-item"><a href="{{ route('blog', ['category' => 'babe-services']) }}">BA/BE Studies</a></li>
-                                            <li class="metas-item"><span>08 Nov 2026</span></li>
-                                            <li class="metas-item"><span>6 min read</span></li>
+                                            @if($blog->category_name)
+                                                <li class="metas-item"><a href="{{ route('blog', ['category' => $blog->category]) }}">{{ $blog->category_name }}</a></li>
+                                            @endif
+                                            <li class="metas-item"><span>{{ $blog->published_at ? $blog->published_at->format('d M Y') : $blog->created_at->format('d M Y') }}</span></li>
+                                            <li class="metas-item"><span>{{ $blog->read_time ?: '5 min read' }}</span></li>
                                         </ul>
                                     </div>
                                 </div>
-
-                                <div class="tf-post-list style-small small-2 hover-img">
-                                    <a href="{{ route('blog.details', ['slug' => 'decentralized-clinical-trials-hybrid-monitoring']) }}" class="image">
-                                        <img src="{{ asset('image/blog/tf-port-grid-2.jpg') }}" data-src="{{ asset('image/blog/tf-port-grid-2.jpg') }}" alt="Decentralized Trials" class="lazyload">
-                                    </a>
-                                    <div class="post-content px-mobile-sm">
-                                        <h5>
-                                            <a href="{{ route('blog.details', ['slug' => 'decentralized-clinical-trials-hybrid-monitoring']) }}" class="name-post">
-                                                Hybrid & Decentralized Clinical Trials: Accelerating Recruitment & Data Integrity
-                                            </a>
-                                        </h5>
-                                        <ul class="post-metas style-2">
-                                            <li class="metas-item"><a href="{{ route('blog', ['category' => 'clinical-trials']) }}">Clinical Trials</a></li>
-                                            <li class="metas-item"><span>03 Nov 2026</span></li>
-                                            <li class="metas-item"><span>5 min read</span></li>
-                                        </ul>
-                                    </div>
-                                </div>
-
-                                <div class="tf-post-list style-small small-2 hover-img">
-                                    <a href="{{ route('blog.details', ['slug' => 'high-throughput-lc-msms-bioanalysis-clinical-trials']) }}" class="image">
-                                        <img src="{{ asset('image/blog/tf-port-grid-3.jpg') }}" data-src="{{ asset('image/blog/tf-port-grid-3.jpg') }}" alt="LC-MS/MS Bioanalysis" class="lazyload">
-                                    </a>
-                                    <div class="post-content px-mobile-sm">
-                                        <h5>
-                                            <a href="{{ route('blog.details', ['slug' => 'high-throughput-lc-msms-bioanalysis-clinical-trials']) }}" class="name-post">
-                                                High-Throughput LC-MS/MS Bioanalysis: Overcoming Matrix Effects in PK Studies
-                                            </a>
-                                        </h5>
-                                        <ul class="post-metas style-2">
-                                            <li class="metas-item"><a href="{{ route('blog', ['category' => 'bioanalytics-pk']) }}">Bioanalytical & PK</a></li>
-                                            <li class="metas-item"><span>28 Oct 2026</span></li>
-                                            <li class="metas-item"><span>6 min read</span></li>
-                                        </ul>
-                                    </div>
-                                </div>
+                                @endforeach
                             </div>
                         </div>
+                        @endif
                     </div>
 
                     <div class="text-center mt-50">
                         <a href="{{ route('blog') }}" class="tf-btn" style="background: var(--primary); color: #fff; padding: 14px 34px; border-radius: 999px; font-weight: 700; display: inline-flex; align-items: center; gap: 8px;">
-                            <span>Explore All Clinical Insights & Articles</span>
+                            <span>Explore All Clinical Insights &amp; Articles</span>
                             <i class="icon-arrow-right"></i>
                         </a>
                     </div>
                 </div>
             </section>
+            @endif
+
+            <!-- Dynamic Sponsor Consultation CTA with Location & Map Widget -->
+            @include('components.cta-section')
 
             <div class="wg-brand tf-spacing-3 mx-30">
                 <div class="tf-marquee">

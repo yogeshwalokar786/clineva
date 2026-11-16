@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use App\Data\ServicesCatalog;
+use App\Models\BlogPost;
 
 class HomeController extends Controller
 {
@@ -18,12 +19,19 @@ class HomeController extends Controller
         $medicoMarketingServices = ServicesCatalog::getByCategory('medico-marketing');
         $allServices = ServicesCatalog::all();
 
+        try {
+            $latestBlogs = BlogPost::published()->latest('published_at')->take(4)->get();
+        } catch (\Throwable $e) {
+            $latestBlogs = collect();
+        }
+
         return view('home', compact(
             'categories',
             'clinicalServices',
             'babeServices',
             'medicoMarketingServices',
-            'allServices'
+            'allServices',
+            'latestBlogs'
         ));
     }
 }
