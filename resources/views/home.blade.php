@@ -681,12 +681,12 @@
                 </div>
             </section>
 
-                        <!-- Client & Sponsor Testimonials (Clean Modern Grid - No Video / No Image) -->
-            <section class="section-testimonials h-1 tf-spacing-3" style="background: #F8FAFC;">
+                        <!-- Client & Sponsor Testimonials (Scrollable Modern Carousel - No Video / No Image) -->
+            <section class="section-testimonials h-1 tf-spacing-3" style="background: #F8FAFC; overflow: hidden;">
                 <div class="tf-container">
-                    <div class="row">
-                        <div class="col-12">
-                            <div class="heading-section mb-60 text-center">
+                    <div class="row align-items-end justify-content-between mb-50 g-30">
+                        <div class="col-lg-8">
+                            <div class="heading-section">
                                 <div class="services-cat-badge" style="display: inline-flex; align-items: center; gap: 8px; padding: 5px 16px; background: rgba(0, 119, 200, 0.08); color: var(--primary); border-radius: 999px; font-size: 13px; font-weight: 700; margin-bottom: 12px;">
                                     <i class="icon-star" style="color: #F59E0B;"></i>
                                     <span>Sponsor &amp; Investigator Endorsements</span>
@@ -694,121 +694,255 @@
                                 <h2 class="title text-anime">
                                     Trusted by Global Clinical Sponsors &amp; Innovators
                                 </h2>
-                                <p class="desc" style="max-width: 680px; margin: 12px auto 0; color: #64748B; font-size: 15px;">
-                                    Industry feedback on Clineva's protocol execution speed, regulatory audit readiness, and bioanalytical PK/PD data integrity.
+                                <p class="desc" style="max-width: 640px; margin: 10px 0 0; color: #64748B; font-size: 15px;">
+                                    Real-world industry feedback on Clineva's protocol execution speed, regulatory audit readiness, and bioanalytical PK/PD data integrity.
                                 </p>
                             </div>
+                        </div>
+                        <div class="col-lg-4 text-lg-end d-flex justify-content-lg-end align-items-center gap-2">
+                            <button type="button" class="testi-prev arrow-btn style-border" style="width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid #CBD5E1; background: #FFFFFF; color: #0A1C32; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.25s ease;" aria-label="Previous Testimonial">
+                                <i class="icon-arrow-left"></i>
+                            </button>
+                            <button type="button" class="testi-next arrow-btn style-border" style="width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid #CBD5E1; background: #FFFFFF; color: #0A1C32; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.25s ease;" aria-label="Next Testimonial">
+                                <i class="icon-arrow-right"></i>
+                            </button>
                         </div>
                     </div>
                 </div>
 
                 <div class="tf-container">
-                    <div class="row rg-30">
-                        <!-- Testimonial Card 1 -->
-                        <div class="col-lg-4 col-md-6">
-                            <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 36px 30px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
-                                <div>
-                                    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px;">
-                                        <div class="rating flex" style="gap: 3px;">
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                        </div>
-                                        <span style="font-size: 11px; font-weight: 700; background: #ECFDF5; color: #059669; padding: 3px 9px; border-radius: 999px;">
-                                            Phase II Oncology
-                                        </span>
-                                    </div>
-                                    <h4 style="font-size: 18px; font-weight: 700; color: #0A1C32; margin-bottom: 12px; line-height: 1.4;">
-                                        &ldquo;Flawless Protocol Execution &amp; High-Speed SDV&rdquo;
-                                    </h4>
-                                    <p style="font-size: 14.5px; line-height: 1.7; color: #475569; margin-bottom: 24px;">
-                                        Clineva managed our Phase II multi-center clinical trial with exceptional precision. Site initiation was completed 3 weeks ahead of schedule, with real-time SDV and query resolution exceeding global audit benchmarks.
-                                    </p>
-                                </div>
-                                <div style="display: flex; align-items: center; gap: 14px; padding-top: 20px; border-top: 1px solid #F1F5F9;">
-                                    <div style="width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #0077C8, #005FA3); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; flex-shrink: 0;">
-                                        RV
-                                    </div>
+                    <div class="swiper tf-swiper sw-testimonials-slider" data-swiper='{
+                        "slidesPerView": 1,
+                        "spaceBetween": 24,
+                        "loop": true,
+                        "autoplay": { "delay": 5000, "disableOnInteraction": false },
+                        "speed": 750,
+                        "navigation": {
+                            "nextEl": ".testi-next",
+                            "prevEl": ".testi-prev"
+                        },
+                        "pagination": {
+                            "el": ".sw-pagination-testi",
+                            "clickable": true
+                        },
+                        "breakpoints": {
+                            "768": { "slidesPerView": 2, "spaceBetween": 24 },
+                            "1200": { "slidesPerView": 3, "spaceBetween": 28 }
+                        }
+                    }'>
+                        <div class="swiper-wrapper">
+                            <!-- Slide 1 -->
+                            <div class="swiper-slide" style="height: auto;">
+                                <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 34px 28px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
                                     <div>
-                                        <div style="font-size: 15px; font-weight: 700; color: #0A1C32;">Dr. Rajesh Varma</div>
-                                        <div style="font-size: 12px; color: #64748B;">VP, Clinical Operations &bull; Global BioPharma</div>
+                                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
+                                            <div class="rating flex" style="gap: 3px;">
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            </div>
+                                            <span style="font-size: 11px; font-weight: 700; background: #ECFDF5; color: #059669; padding: 3px 9px; border-radius: 999px;">
+                                                Phase II Oncology
+                                            </span>
+                                        </div>
+                                        <h4 style="font-size: 17.5px; font-weight: 700; color: #0A1C32; margin-bottom: 12px; line-height: 1.4;">
+                                            &ldquo;Flawless Protocol Execution &amp; High-Speed SDV&rdquo;
+                                        </h4>
+                                        <p style="font-size: 14px; line-height: 1.7; color: #475569; margin-bottom: 22px;">
+                                            Clineva managed our Phase II multi-center clinical trial with exceptional precision. Site initiation was completed 3 weeks ahead of schedule, with real-time SDV and query resolution exceeding global audit benchmarks.
+                                        </p>
+                                    </div>
+                                    <div style="display: flex; align-items: center; gap: 14px; padding-top: 18px; border-top: 1px solid #F1F5F9;">
+                                        <div style="width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #0077C8, #005FA3); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; flex-shrink: 0;">
+                                            RV
+                                        </div>
+                                        <div>
+                                            <div style="font-size: 15px; font-weight: 700; color: #0A1C32;">Dr. Rajesh Varma</div>
+                                            <div style="font-size: 12px; color: #64748B;">VP, Clinical Operations &bull; Global BioPharma</div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
-                        </div>
 
-                        <!-- Testimonial Card 2 -->
-                        <div class="col-lg-4 col-md-6">
-                            <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 36px 30px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
-                                <div>
-                                    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px;">
-                                        <div class="rating flex" style="gap: 3px;">
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                        </div>
-                                        <span style="font-size: 11px; font-weight: 700; background: #EFF6FF; color: #1D4ED8; padding: 3px 9px; border-radius: 999px;">
-                                            CDSCO &amp; GCP Audit
-                                        </span>
-                                    </div>
-                                    <h4 style="font-size: 18px; font-weight: 700; color: #0A1C32; margin-bottom: 12px; line-height: 1.4;">
-                                        &ldquo;Uncompromising Quality &amp; Regulatory Intelligence&rdquo;
-                                    </h4>
-                                    <p style="font-size: 14.5px; line-height: 1.7; color: #475569; margin-bottom: 24px;">
-                                        The regulatory intelligence and GCP compliance standards demonstrated by Clineva were exemplary. Their inspection-ready TMF architecture and zero-critical-finding audits gave our executive committee complete confidence.
-                                    </p>
-                                </div>
-                                <div style="display: flex; align-items: center; gap: 14px; padding-top: 20px; border-top: 1px solid #F1F5F9;">
-                                    <div style="width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #0EA5E9, #0284C7); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; flex-shrink: 0;">
-                                        EM
-                                    </div>
+                            <!-- Slide 2 -->
+                            <div class="swiper-slide" style="height: auto;">
+                                <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 34px 28px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
                                     <div>
-                                        <div style="font-size: 15px; font-weight: 700; color: #0A1C32;">Elena Martinez</div>
-                                        <div style="font-size: 12px; color: #64748B;">Head of Regulatory Affairs &bull; European Sponsor</div>
+                                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
+                                            <div class="rating flex" style="gap: 3px;">
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            </div>
+                                            <span style="font-size: 11px; font-weight: 700; background: #EFF6FF; color: #1D4ED8; padding: 3px 9px; border-radius: 999px;">
+                                                CDSCO &amp; GCP Audit
+                                            </span>
+                                        </div>
+                                        <h4 style="font-size: 17.5px; font-weight: 700; color: #0A1C32; margin-bottom: 12px; line-height: 1.4;">
+                                            &ldquo;Uncompromising Quality &amp; Regulatory Intelligence&rdquo;
+                                        </h4>
+                                        <p style="font-size: 14px; line-height: 1.7; color: #475569; margin-bottom: 22px;">
+                                            The regulatory intelligence and GCP compliance standards demonstrated by Clineva were exemplary. Their inspection-ready TMF architecture and zero-critical-finding audits gave our executive committee complete confidence.
+                                        </p>
+                                    </div>
+                                    <div style="display: flex; align-items: center; gap: 14px; padding-top: 18px; border-top: 1px solid #F1F5F9;">
+                                        <div style="width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #0EA5E9, #0284C7); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; flex-shrink: 0;">
+                                            EM
+                                        </div>
+                                        <div>
+                                            <div style="font-size: 15px; font-weight: 700; color: #0A1C32;">Elena Martinez</div>
+                                            <div style="font-size: 12px; color: #64748B;">Head of Regulatory Affairs &bull; European Sponsor</div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
-                        </div>
 
-                        <!-- Testimonial Card 3 -->
-                        <div class="col-lg-4 col-md-6">
-                            <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 36px 30px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
-                                <div>
-                                    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px;">
-                                        <div class="rating flex" style="gap: 3px;">
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                            <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
-                                        </div>
-                                        <span style="font-size: 11px; font-weight: 700; background: #FAF5FF; color: #7E22CE; padding: 3px 9px; border-radius: 999px;">
-                                            BA/BE &amp; PK Assays
-                                        </span>
-                                    </div>
-                                    <h4 style="font-size: 18px; font-weight: 700; color: #0A1C32; margin-bottom: 12px; line-height: 1.4;">
-                                        &ldquo;High-Throughput LC-MS/MS Bioanalysis on Schedule&rdquo;
-                                    </h4>
-                                    <p style="font-size: 14.5px; line-height: 1.7; color: #475569; margin-bottom: 24px;">
-                                        Our complex generic BA/BE program required sensitive bioanalytical assay validation with rapid turnaround. Clineva's method development, sample throughput, and statistical PK reporting were world-class and delivered on time.
-                                    </p>
-                                </div>
-                                <div style="display: flex; align-items: center; gap: 14px; padding-top: 20px; border-top: 1px solid #F1F5F9;">
-                                    <div style="width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #6366F1, #4F46E5); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; flex-shrink: 0;">
-                                        AK
-                                    </div>
+                            <!-- Slide 3 -->
+                            <div class="swiper-slide" style="height: auto;">
+                                <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 34px 28px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
                                     <div>
-                                        <div style="font-size: 15px; font-weight: 700; color: #0A1C32;">Dr. Arun Kulkarni</div>
-                                        <div style="font-size: 12px; color: #64748B;">Director, Clinical Pharmacology &bull; Novasyn Labs</div>
+                                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
+                                            <div class="rating flex" style="gap: 3px;">
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            </div>
+                                            <span style="font-size: 11px; font-weight: 700; background: #FAF5FF; color: #7E22CE; padding: 3px 9px; border-radius: 999px;">
+                                                BA/BE &amp; PK Assays
+                                            </span>
+                                        </div>
+                                        <h4 style="font-size: 17.5px; font-weight: 700; color: #0A1C32; margin-bottom: 12px; line-height: 1.4;">
+                                            &ldquo;High-Throughput LC-MS/MS Bioanalysis on Schedule&rdquo;
+                                        </h4>
+                                        <p style="font-size: 14px; line-height: 1.7; color: #475569; margin-bottom: 22px;">
+                                            Our complex generic BA/BE program required sensitive bioanalytical assay validation with rapid turnaround. Clineva's method development, sample throughput, and statistical PK reporting were world-class and delivered on time.
+                                        </p>
+                                    </div>
+                                    <div style="display: flex; align-items: center; gap: 14px; padding-top: 18px; border-top: 1px solid #F1F5F9;">
+                                        <div style="width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #6366F1, #4F46E5); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; flex-shrink: 0;">
+                                            AK
+                                        </div>
+                                        <div>
+                                            <div style="font-size: 15px; font-weight: 700; color: #0A1C32;">Dr. Arun Kulkarni</div>
+                                            <div style="font-size: 12px; color: #64748B;">Director, Clinical Pharmacology &bull; Novasyn Labs</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 4 -->
+                            <div class="swiper-slide" style="height: auto;">
+                                <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 34px 28px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
+                                    <div>
+                                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
+                                            <div class="rating flex" style="gap: 3px;">
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            </div>
+                                            <span style="font-size: 11px; font-weight: 700; background: #FEF3C7; color: #B45309; padding: 3px 9px; border-radius: 999px;">
+                                                Phase III Pivotal
+                                            </span>
+                                        </div>
+                                        <h4 style="font-size: 17.5px; font-weight: 700; color: #0A1C32; margin-bottom: 12px; line-height: 1.4;">
+                                            &ldquo;Seamless Extension of Our Sponsor Team&rdquo;
+                                        </h4>
+                                        <p style="font-size: 14px; line-height: 1.7; color: #475569; margin-bottom: 22px;">
+                                            From ethical committee submissions through database lock, Clineva's clinical project managers operated as a seamless extension of our team. Protocol compliance and patient safety monitoring were second to none.
+                                        </p>
+                                    </div>
+                                    <div style="display: flex; align-items: center; gap: 14px; padding-top: 18px; border-top: 1px solid #F1F5F9;">
+                                        <div style="width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #10B981, #059669); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; flex-shrink: 0;">
+                                            MV
+                                        </div>
+                                        <div>
+                                            <div style="font-size: 15px; font-weight: 700; color: #0A1C32;">Dr. Marcus Vance</div>
+                                            <div style="font-size: 12px; color: #64748B;">Chief Medical Officer &bull; Celesta Therapeutics USA</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 5 -->
+                            <div class="swiper-slide" style="height: auto;">
+                                <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 34px 28px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
+                                    <div>
+                                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
+                                            <div class="rating flex" style="gap: 3px;">
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            </div>
+                                            <span style="font-size: 11px; font-weight: 700; background: #FCE7F3; color: #BE185D; padding: 3px 9px; border-radius: 999px;">
+                                                Principal Investigator
+                                            </span>
+                                        </div>
+                                        <h4 style="font-size: 17.5px; font-weight: 700; color: #0A1C32; margin-bottom: 12px; line-height: 1.4;">
+                                            &ldquo;Benchmark Experience for Clinical Trial Sites&rdquo;
+                                        </h4>
+                                        <p style="font-size: 14px; line-height: 1.7; color: #475569; margin-bottom: 22px;">
+                                            Working alongside Clineva's CRAs has been a benchmark experience. Patient enrollment targets were met ahead of time, ICF documentation was rigorous, and investigational product accountability was maintained impeccably.
+                                        </p>
+                                    </div>
+                                    <div style="display: flex; align-items: center; gap: 14px; padding-top: 18px; border-top: 1px solid #F1F5F9;">
+                                        <div style="width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #EC4899, #DB2777); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; flex-shrink: 0;">
+                                            AS
+                                        </div>
+                                        <div>
+                                            <div style="font-size: 15px; font-weight: 700; color: #0A1C32;">Prof. Anita Sen</div>
+                                            <div style="font-size: 12px; color: #64748B;">Principal Investigator &bull; Apex Multispecialty Hospital</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 6 -->
+                            <div class="swiper-slide" style="height: auto;">
+                                <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 34px 28px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
+                                    <div>
+                                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
+                                            <div class="rating flex" style="gap: 3px;">
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                                <i class="icon-star" style="color: #F59E0B; font-size: 15px;"></i>
+                                            </div>
+                                            <span style="font-size: 11px; font-weight: 700; background: #E0E7FF; color: #4338CA; padding: 3px 9px; border-radius: 999px;">
+                                                Pharmacovigilance
+                                            </span>
+                                        </div>
+                                        <h4 style="font-size: 17.5px; font-weight: 700; color: #0A1C32; margin-bottom: 12px; line-height: 1.4;">
+                                            &ldquo;Robust Safety Reporting &amp; Expedited Filings&rdquo;
+                                        </h4>
+                                        <p style="font-size: 14px; line-height: 1.7; color: #475569; margin-bottom: 22px;">
+                                            Clineva's medical review and safety reporting infrastructure allowed our expedited SUSAR filings to proceed without a single query. Their 24/7 medical monitoring support is thoroughly reliable and CDSCO compliant.
+                                        </p>
+                                    </div>
+                                    <div style="display: flex; align-items: center; gap: 14px; padding-top: 18px; border-top: 1px solid #F1F5F9;">
+                                        <div style="width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #8B5CF6, #6D28D9); color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; flex-shrink: 0;">
+                                            DH
+                                        </div>
+                                        <div>
+                                            <div style="font-size: 15px; font-weight: 700; color: #0A1C32;">Dr. David Holbrook</div>
+                                            <div style="font-size: 12px; color: #64748B;">Senior Director, Pharmacovigilance &bull; Nordic Biotech</div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
+                    <div class="sw-pagination-testi sw-pagination mt-35 justify-content-center" style="display: flex; gap: 8px;"></div>
                 </div>
             </section>
 
