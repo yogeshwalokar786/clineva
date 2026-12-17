@@ -414,46 +414,12 @@
                         height: 540px !important;
                         border-radius: 20px;
                         overflow: hidden;
-                        background-image: linear-gradient(180deg, rgba(10, 28, 50, 0.48) 0%, rgba(10, 28, 50, 0.72) 100%), url('{{ asset('image/services/cro-selection.jpg') }}') !important;
+                        background-image: linear-gradient(180deg, rgba(10, 28, 50, 0.28) 0%, rgba(10, 28, 50, 0.45) 100%), url('{{ asset('image/services/cro-selection.jpg') }}') !important;
                         background-size: cover !important;
                         background-position: center !important;
-                        align-items: flex-start !important;
-                        padding-top: 72px;
                     }
-                    .clineva-facility-banner-content {
-                        text-align: center;
-                        max-width: 720px;
-                        padding: 0 24px;
-                        color: #FFFFFF;
-                    }
-                    .clineva-facility-pill {
-                        display: inline-flex;
-                        align-items: center;
-                        gap: 8px;
-                        padding: 6px 16px;
-                        border-radius: 999px;
-                        background: rgba(255, 255, 255, 0.14);
-                        backdrop-filter: blur(8px);
-                        border: 1px solid rgba(255, 255, 255, 0.25);
-                        color: #E0F2FE;
-                        font-size: 12.5px;
-                        font-weight: 700;
-                        letter-spacing: 0.4px;
-                        text-transform: uppercase;
-                        margin-bottom: 14px;
-                    }
-                    .clineva-facility-banner-content h3 {
-                        color: #FFFFFF;
-                        font-size: 30px;
-                        font-weight: 700;
-                        line-height: 1.25;
-                        margin: 0 0 8px;
-                    }
-                    .clineva-facility-banner-content p {
-                        color: rgba(255, 255, 255, 0.88);
-                        font-size: 15px;
-                        line-height: 1.6;
-                        margin: 0;
+                    .section-appointmrent.h-1 .wg-video.style-2 .popup-youtube {
+                        top: 25% !important;
                     }
                     .home-compact-form-card {
                         max-width: 1040px !important;
@@ -523,13 +489,9 @@
                     @media (max-width: 991px) {
                         .section-appointmrent.h-1 .wg-video.style-2 {
                             height: 320px !important;
-                            padding-top: 38px;
                         }
-                        .clineva-facility-banner-content h3 {
-                            font-size: 22px;
-                        }
-                        .clineva-facility-banner-content p {
-                            font-size: 13.5px;
+                        .section-appointmrent.h-1 .wg-video.style-2 .popup-youtube {
+                            top: 26% !important;
                         }
                         .home-compact-form-card {
                             margin: -115px 12px 0 !important;
@@ -580,14 +542,14 @@
                     </div>
                 </div>
                 <div class="wg-video style-2">
-                    <div class="clineva-facility-banner-content">
-                        <div class="clineva-facility-pill">
-                            <i class="icon-safety" style="color: #38BDF8;"></i>
-                            <span>ICH-GCP &amp; GLP Accredited Research</span>
+                    <a href="https://www.youtube.com/watch?v=6WbUc76FuIk" class="popup-youtube">
+                        <div class="icon">
+                            <i class="icon-play icon-color-red"></i>
                         </div>
-                        <h3>Partner With Our Clinical &amp; Bioanalytical Team</h3>
-                        <p>From Phase I–IV trial execution to BA/BE monitoring and CDSCO regulatory submissions.</p>
-                    </div>
+                        <div class="wave"></div>
+                        <div class="wave"></div>
+                        <div class="wave"></div>
+                    </a>
                 </div>
                 <div class="form-contact-us clineva-contact-form-card home-compact-form-card">
                     <div class="heading-form text-center">
