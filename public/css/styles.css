@@ -15718,4 +15718,19 @@ a.mapboxgl-ctrl-logo {
   transform: none !important;
 }
 
+/* Justified multi-line editorial & service descriptions */
+.hero-lead-desc,
+.commitments-desc,
+.commitment-value-card .value-text,
+.service-desc,
+.section-appointmrent.h-1 .heading-section .text,
+.testi-card p,
+.blog-details-content p,
+.policy-content p,
+.service-details-content p,
+.section-about p {
+  text-align: justify;
+  text-justify: inter-word;
+}
+
 /*# sourceMappingURL=styles.css.map */
