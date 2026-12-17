@@ -30,7 +30,7 @@ class Setting extends Model
             'site_name' => 'Clineva Research Laboratories',
             'contact_email' => 'priti.gotpagar@clineva.in',
             'contact_phone' => '+91 9870484499',
-            'contact_address' => 'D-318, Phase II, Turbhe MIDC, TTC Industrial Area, Navi Mumbai, Maharashtra 400705',
+            'contact_address' => 'Shop No.: 10, Patidar Complex, Kannawmar Nagar (2), Vikhroli (East), Mumbai 400083',
             'working_hours' => 'Mon – Sat: 9:00 AM – 6:00 PM',
             'footer_description' => 'Clineva Research Laboratories is a premier global Clinical Research Organization (CRO) delivering Phase I–IV clinical operations, BA/BE studies, bioanalytical PK/PD investigations, and regulatory intelligence across global markets.',
             'copyright_text' => '© ' . date('Y') . ' Clineva Research Laboratories. All rights reserved.',

@@ -374,7 +374,7 @@ INSERT INTO `settings` (`id`, `key`, `value`, `group`, `created_at`, `updated_at
 (1, 'site_name', 'Clineva Research Laboratories', 'general', '2026-11-14 00:00:00', '2026-11-14 00:00:00'),
 (2, 'contact_email', 'priti.gotpagar@clineva.in', 'contact', '2026-11-14 00:00:00', '2026-11-14 00:00:00'),
 (3, 'contact_phone', '+91 9870484499', 'contact', '2026-11-14 00:00:00', '2026-11-14 00:00:00'),
-(4, 'contact_address', 'D-318, Phase II, Turbhe MIDC, TTC Industrial Area, Navi Mumbai, Maharashtra 400705', 'contact', '2026-11-14 00:00:00', '2026-11-14 00:00:00'),
+(4, 'contact_address', 'Shop No.: 10, Patidar Complex, Kannawmar Nagar (2), Vikhroli (East), Mumbai 400083', 'contact', '2026-11-14 00:00:00', '2026-11-14 00:00:00'),
 (5, 'working_hours', 'Mon – Sat: 9:00 AM – 6:00 PM', 'contact', '2026-11-14 00:00:00', '2026-11-14 00:00:00'),
 (6, 'footer_description', 'Clineva Research Laboratories is a premier global Clinical Research Organization (CRO) delivering Phase I–IV clinical operations, BA/BE studies, bioanalytical PK/PD investigations, and regulatory intelligence across global markets.', 'footer', '2026-11-14 00:00:00', '2026-11-14 00:00:00'),
 (7, 'copyright_text', '© 2026 Clineva Research Laboratories. All rights reserved.', 'footer', '2026-11-14 00:00:00', '2026-11-14 00:00:00'),
