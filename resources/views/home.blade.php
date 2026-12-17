@@ -405,18 +405,106 @@
                 </script>
             </section>
 
-            <section class="section-appointmrent h-1 mx-30">
+            <section class="section-appointmrent h-1 mx-30" style="margin-bottom: 60px;">
+                <style>
+                    .section-appointmrent.h-1 .heading-section .tf-container.tf-spacing-3 {
+                        margin-bottom: 40px !important;
+                    }
+                    .section-appointmrent.h-1 .wg-video.style-2 {
+                        height: 540px !important;
+                        border-radius: 20px;
+                        overflow: hidden;
+                    }
+                    .section-appointmrent.h-1 .wg-video.style-2 .popup-youtube {
+                        top: 25% !important;
+                    }
+                    .home-compact-form-card {
+                        max-width: 1040px !important;
+                        height: auto !important;
+                        margin: -240px auto 0 !important;
+                        padding: 30px 36px !important;
+                        background: #FFFFFF;
+                        border: 1px solid #E2E8F0;
+                        border-radius: 20px !important;
+                        box-shadow: 0 22px 55px rgba(10, 28, 50, 0.12) !important;
+                        position: relative;
+                        z-index: 10;
+                    }
+                    .home-compact-form-card .heading-form {
+                        margin-bottom: 20px !important;
+                    }
+                    .home-compact-form-card .heading-form .title {
+                        font-size: 26px !important;
+                        margin-bottom: 6px !important;
+                        color: #0A1C32;
+                    }
+                    .home-compact-form-card .heading-form .desc {
+                        font-size: 14px !important;
+                        color: #64748B;
+                        margin: 0;
+                    }
+                    .home-compact-form-card .clineva-field-label {
+                        display: block;
+                        font-size: 12.5px;
+                        font-weight: 600;
+                        color: #1E293B;
+                        margin-bottom: 5px;
+                    }
+                    .home-compact-form-card .clineva-minimal-input,
+                    .home-compact-form-card .clineva-minimal-select {
+                        width: 100%;
+                        height: 44px;
+                        padding: 9px 14px;
+                        font-size: 14px;
+                        border-radius: 10px;
+                        border: 1px solid #CBD5E1;
+                        background: #F8FAFC;
+                        color: #0A1C32;
+                        transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+                    }
+                    .home-compact-form-card .clineva-minimal-textarea {
+                        width: 100%;
+                        height: 76px;
+                        min-height: 76px;
+                        padding: 10px 14px;
+                        font-size: 14px;
+                        border-radius: 10px;
+                        border: 1px solid #CBD5E1;
+                        background: #F8FAFC;
+                        color: #0A1C32;
+                        resize: vertical;
+                        transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+                    }
+                    .home-compact-form-card .clineva-minimal-input:focus,
+                    .home-compact-form-card .clineva-minimal-select:focus,
+                    .home-compact-form-card .clineva-minimal-textarea:focus {
+                        background: #FFFFFF;
+                        border-color: #0077C8;
+                        box-shadow: 0 0 0 3px rgba(0, 119, 200, 0.12);
+                        outline: none;
+                    }
+                    @media (max-width: 991px) {
+                        .section-appointmrent.h-1 .wg-video.style-2 {
+                            height: 320px !important;
+                        }
+                        .section-appointmrent.h-1 .wg-video.style-2 .popup-youtube {
+                            top: 26% !important;
+                        }
+                        .home-compact-form-card {
+                            margin: -115px 12px 0 !important;
+                            padding: 24px 20px !important;
+                        }
+                    }
+                </style>
                 <div class="heading-section">
                     <div class="tf-container tf-spacing-3">
-                        <div class="row rg-30">
+                        <div class="row rg-30 align-items-center">
                             <div class="col-xl-6">
-                                <h2 class="title mb-30 text-anime-wave text-anime">
-                                    Excellence in Healthcare
-                                    <br>Compassion in Service
+                                <h2 class="title mb-20 text-anime-wave text-anime">
+                                    Excellence in Clinical Research
+                                    <br>Precision in Every Study
                                 </h2>
-                                <div class="text wow fadeInUp">We specialize in advanced hematology care, diagnosing and treating
-                                    wide range of blood disorders and diseases. Our expert hematologists
-                                    provide personalized treatment plans for conditions.
+                                <div class="text wow fadeInUp">We deliver end-to-end Phase I–IV clinical operations, BA/BE studies, bioanalytical PK/PD investigations, and global regulatory intelligence tailored to pharmaceutical and biotech sponsors.
                                 </div>
                             </div>
                             <div class="col-xl-6">
@@ -460,18 +548,18 @@
                         <div class="wave"></div>
                     </a>
                 </div>
-                <div class="form-contact-us clineva-contact-form-card" style="max-width: 1180px; height: auto; margin-left: auto; margin-right: auto; padding: 44px 42px; position: relative; z-index: 10;">
-                    <div class="heading-form text-center mb-30">
+                <div class="form-contact-us clineva-contact-form-card home-compact-form-card">
+                    <div class="heading-form text-center">
                         <div class="title text-anime">
                             Contact Us.
                         </div>
-                        <div class="desc text-anime" style="color: #64748B;">
+                        <div class="desc text-anime">
                             Share your project details below and our specialists will get back to you promptly.
                         </div>
                     </div>
 
                     @if(session('contact_success'))
-                        <div class="mb-4 p-3 rounded-3" style="background: rgba(16, 185, 129, 0.1); border: 1px solid #10B981; color: #065F46; font-size: 14.5px;">
+                        <div class="mb-3 p-3 rounded-3" style="background: rgba(16, 185, 129, 0.1); border: 1px solid #10B981; color: #065F46; font-size: 14px;">
                             <strong>✓ Message Sent!</strong> {{ session('contact_success') }}
                         </div>
                     @endif
@@ -479,17 +567,17 @@
                     <form id="homeContactForm" action="{{ route('contact.submit') }}" method="POST">
                         @csrf
                         <div class="row g-3">
-                            <div class="col-md-6">
+                            <div class="col-md-4">
                                 <label class="clineva-field-label" for="home_contact_name">Full Name *</label>
                                 <input type="text" id="home_contact_name" name="name" class="clineva-minimal-input" placeholder="Your full name" required value="{{ old('name') }}">
                                 @error('name') <span class="text-danger small">{{ $message }}</span> @enderror
                             </div>
-                            <div class="col-md-6">
+                            <div class="col-md-4">
                                 <label class="clineva-field-label" for="home_contact_email">Email Address *</label>
                                 <input type="email" id="home_contact_email" name="email" class="clineva-minimal-input" placeholder="you@company.com" required value="{{ old('email') }}">
                                 @error('email') <span class="text-danger small">{{ $message }}</span> @enderror
                             </div>
-                            <div class="col-md-6">
+                            <div class="col-md-4">
                                 <label class="clineva-field-label" for="home_contact_phone">Phone Number *</label>
                                 <input type="tel" id="home_contact_phone" name="phone" class="clineva-minimal-input" placeholder="+91 98704 84499" required value="{{ old('phone') }}">
                                 @error('phone') <span class="text-danger small">{{ $message }}</span> @enderror
@@ -498,7 +586,7 @@
                                 <label class="clineva-field-label" for="home_contact_company">Company / Organization</label>
                                 <input type="text" id="home_contact_company" name="company" class="clineva-minimal-input" placeholder="Pharmaceutical / Biotech / CRO" value="{{ old('company') }}">
                             </div>
-                            <div class="col-12">
+                            <div class="col-md-6">
                                 <label class="clineva-field-label" for="home_contact_service">Service of Interest</label>
                                 <select id="home_contact_service" name="service" class="clineva-minimal-select">
                                     <option value="">Select a service (Optional)</option>
@@ -518,18 +606,21 @@
                             </div>
                             <div class="col-12">
                                 <label class="clineva-field-label" for="home_contact_message">Message *</label>
-                                <textarea id="home_contact_message" name="message" class="clineva-minimal-textarea" placeholder="Write your message or study inquiry..." required>{{ old('message') }}</textarea>
+                                <textarea id="home_contact_message" name="message" class="clineva-minimal-textarea" rows="2" placeholder="Write your message or study inquiry..." required>{{ old('message') }}</textarea>
                                 @error('message') <span class="text-danger small">{{ $message }}</span> @enderror
                             </div>
-                            <div class="col-12 mt-3 text-center">
-                                <button type="submit" id="homeContactSubmitBtn" class="tf-btn" style="width: auto; min-width: 220px;">
+                            <div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-3 pt-1">
+                                <span style="font-size: 12.5px; color: #64748B;">
+                                    <i class="icon-lock me-1" style="color: #0077C8;"></i> Confidential &amp; NDA-ready &bull; Response within 24 hours
+                                </span>
+                                <button type="submit" id="homeContactSubmitBtn" class="tf-btn" style="width: auto; min-width: 195px; padding: 13px 28px;">
                                     <span>Send Message</span>
                                     <i class="icon-arrow-right"></i>
                                 </button>
                             </div>
                         </div>
 
-                        <div id="homeContactSuccessAlert" class="mt-4 p-3 rounded-3 d-none" style="background: rgba(16, 185, 129, 0.1); border: 1px solid #10B981; color: #065F46; font-size: 14.5px;">
+                        <div id="homeContactSuccessAlert" class="mt-3 p-3 rounded-3 d-none" style="background: rgba(16, 185, 129, 0.1); border: 1px solid #10B981; color: #065F46; font-size: 14px;">
                             <i class="icon-check me-2" style="color: #10B981;"></i>
                             <span id="homeContactSuccessMsg">Thank you! Your message has been received. Our team will get back to you shortly.</span>
                         </div>
