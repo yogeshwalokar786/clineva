@@ -98,10 +98,12 @@ class Setting extends Model
         $title = $all[$prefix . 'title'] ?? ($defaults[$prefix . 'title'] ?? (self::get('site_name') . ' - ' . ucfirst($page)));
         $description = $all[$prefix . 'description'] ?? ($defaults[$prefix . 'description'] ?? self::get('footer_description'));
         $keywords = $all[$prefix . 'keywords'] ?? ($defaults[$prefix . 'keywords'] ?? 'clinical research, CRO, BA/BE studies, clinical trials, Clineva');
-        $canonical = $all[$prefix . 'canonical'] ?? url()->current();
+        $path = request()->getPathInfo();
+        $canonical = $all[$prefix . 'canonical'] ?? ('https://clineva.in' . ($path === '/' ? '/' : $path));
         $ogTitle = $all[$prefix . 'og_title'] ?? $title;
         $ogDescription = $all[$prefix . 'og_description'] ?? $description;
-        $ogImage = $all[$prefix . 'og_image'] ?? ($all['seo_global_og_image'] ?? asset('image/logo/logo-main.png'));
+        $rawOgImage = $all[$prefix . 'og_image'] ?? ($all['seo_global_og_image'] ?? '/image/logo/logo-main.png');
+        $ogImage = str_starts_with($rawOgImage, 'http') ? $rawOgImage : ('https://clineva.in/' . ltrim($rawOgImage, '/'));
         $robots = $all['seo_global_robots'] ?? 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1';
 
         return [

@@ -38,25 +38,25 @@
                 "publisher": {
                     "@@type": "Organization",
                     "name": "{{ $siteSettings['site_name'] ?? 'Clineva Research Laboratories' }}",
-                    "url": "{{ url('/') }}",
-                    "logo": "{{ asset('image/logo/logo-main.png') }}"
+                    "url": "https://clineva.in/",
+                    "logo": "https://clineva.in/image/logo/logo-main.png"
                 }
             },
             {
                 "@@type": "BreadcrumbList",
-                "@@id": "{{ route('blog') }}#breadcrumb",
+                "@@id": "https://clineva.in/blog#breadcrumb",
                 "itemListElement": [
                     {
                         "@@type": "ListItem",
                         "position": 1,
                         "name": "Home",
-                        "item": "{{ url('/') }}"
+                        "item": "https://clineva.in/"
                     },
                     {
                         "@@type": "ListItem",
                         "position": 2,
                         "name": "Blogs",
-                        "item": "{{ route('blog') }}"
+                        "item": "https://clineva.in/blog"
                     }
                 ]
             }

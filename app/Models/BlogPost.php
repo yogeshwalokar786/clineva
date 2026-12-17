@@ -216,7 +216,7 @@ class BlogPost extends Model
                     '@type' => $schemaType,
                     '@id' => $canonical . '#article',
                     'isPartOf' => [
-                        '@id' => url('/') . '#website'
+                        '@id' => 'https://clineva.in/#website'
                     ],
                     'headline' => $this->title,
                     'description' => $this->seo_meta_description,
@@ -231,15 +231,15 @@ class BlogPost extends Model
                     'author' => [
                         '@type' => 'Organization',
                         'name' => 'Clineva Research Laboratories',
-                        'url' => url('/')
+                        'url' => 'https://clineva.in/'
                     ],
                     'publisher' => [
                         '@type' => 'Organization',
                         'name' => 'Clineva Research Laboratories',
-                        'url' => url('/'),
+                        'url' => 'https://clineva.in/',
                         'logo' => [
                             '@type' => 'ImageObject',
-                            'url' => asset('image/logo/logo-main.png')
+                            'url' => 'https://clineva.in/image/logo/logo-main.png'
                         ]
                     ],
                     'articleSection' => $this->category_name
@@ -252,7 +252,7 @@ class BlogPost extends Model
                             '@type' => 'ListItem',
                             'position' => 1,
                             'name' => 'Home',
-                            'item' => url('/')
+                            'item' => 'https://clineva.in/'
                         ],
                         [
                             '@type' => 'ListItem',

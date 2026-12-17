@@ -17,13 +17,13 @@
         <meta name="description" content="@yield('meta_description', 'Clineva Research Laboratories is an ISO 9001 and GCP compliant Contract Research Organization (CRO) specializing in clinical trials, BA/BE studies, bioanalytical LC-MS/MS, and medico-marketing services.')">
         <meta name="keywords" content="clinical trials CRO, bioequivalence studies, BA/BE India, ICH-GCP clinical research, bioanalytical LC-MS/MS, medico-marketing publications, Clineva Research Laboratories">
         <meta name="author" content="Clineva Research Laboratories" />
-        <link rel="canonical" href="{{ url()->current() }}">
+        <link rel="canonical" href="{{ 'https://clineva.in' . (request()->getPathInfo() === '/' ? '/' : request()->getPathInfo()) }}">
         <meta property="og:site_name" content="Clineva Research Laboratories">
-        <meta property="og:url" content="{{ url()->current() }}">
+        <meta property="og:url" content="{{ 'https://clineva.in' . (request()->getPathInfo() === '/' ? '/' : request()->getPathInfo()) }}">
         <meta property="og:type" content="website">
         <meta property="og:title" content="@yield('title', 'Clineva Research Laboratories - Leading Global CRO')">
         <meta property="og:description" content="@yield('meta_description', 'ISO 9001 & GCP compliant clinical research laboratories specializing in clinical trials, BA/BE studies, and bioanalysis.')">
-        <meta property="og:image" content="{{ asset('image/logo/logo-main.png') }}">
+        <meta property="og:image" content="https://clineva.in/image/logo/logo-main.png">
         <meta name="twitter:card" content="summary_large_image">
     @endif
 
@@ -40,8 +40,8 @@
             '@context' => 'https://schema.org',
             '@type' => 'MedicalOrganization',
             'name' => $siteSettings['site_name'] ?? 'Clineva Research Laboratories',
-            'url' => url('/'),
-            'logo' => asset('image/logo/logo-main.png'),
+            'url' => 'https://clineva.in/',
+            'logo' => 'https://clineva.in/image/logo/logo-main.png',
             'description' => $siteSettings['footer_description'] ?? 'Clineva Research Laboratories is a premier global Clinical Research Organization (CRO).',
             'telephone' => $siteSettings['contact_phone'] ?? '+91 9870484499',
             'email' => $siteSettings['contact_email'] ?? 'info@clineva.in',
@@ -61,11 +61,11 @@
             '@context' => 'https://schema.org',
             '@type' => 'WebSite',
             'name' => $siteSettings['site_name'] ?? 'Clineva Research Laboratories',
-            'url' => url('/'),
+            'url' => 'https://clineva.in/',
             'publisher' => [
                 '@type' => 'Organization',
                 'name' => $siteSettings['site_name'] ?? 'Clineva Research Laboratories',
-                'url' => url('/'),
+                'url' => 'https://clineva.in/',
             ],
             'creator' => [
                 '@type' => 'Organization',

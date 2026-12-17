@@ -77,7 +77,7 @@
                 "name": "Clineva Research Laboratories",
                 "logo": {
                     "@@type": "ImageObject",
-                    "url": "{{ asset('image/logo/logo-main.png') }}"
+                    "url": "https://clineva.in/image/logo/logo-main.png"
                 }
             }
         }
