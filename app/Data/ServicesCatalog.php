@@ -41,7 +41,7 @@ class ServicesCatalog
                 'title' => 'Clinical Operations',
                 'subtitle' => 'End-to-End Integrated Clinical Trial Execution',
                 'icon' => 'icon-stethoscope',
-                'image' => 'image/section/img-services-details-1.jpg',
+                'image' => 'image/services/clinical-operations.jpg',
                 'short_desc' => 'Professional management of all clinical trial aspects with quality and data integrity at the forefront.',
                 'paragraphs' => [
                     "Clineva's dedicated team can help manage your most important clinical trials. From start to finish, we'll ensure that all aspects of your trial are professionally handled with quality and integrity of data always at the forefront while establishing the shortest route to market for your product.",
@@ -70,7 +70,7 @@ class ServicesCatalog
                 'title' => 'Project Management',
                 'subtitle' => 'On-Time Delivery Within Budget & Highest Quality',
                 'icon' => 'icon-suitcase',
-                'image' => 'image/section/img-section-lab-h1.jpg',
+                'image' => 'image/services/project-management.jpg',
                 'short_desc' => 'Meticulous trial management ensuring on-time delivery within budgets and highest quality output.',
                 'paragraphs' => [
                     'Project Management is our major competence. Our team works effectively and meticulously to manage all critical aspects of the trial to ensure on-time delivery of results, within reasonable budgets and with the highest quality output.',
@@ -99,7 +99,7 @@ class ServicesCatalog
                 'title' => 'Clinical Trial Monitoring',
                 'subtitle' => 'Protecting Patient Safety, Rights & Data Integrity',
                 'icon' => 'icon-diagnostic',
-                'image' => 'image/section/img-services-details-2.jpg',
+                'image' => 'image/services/clinical-trial-monitoring.jpg',
                 'short_desc' => 'Therapeutically aligned, skilled monitors ensuring complete site control and GCP compliance.',
                 'paragraphs' => [
                     "Clineva's team ensures complete control of the monitoring services at clinical sites. Our monitors are highly skilled, therapeutically aligned, trained, and committed to excellence in every study with the highest standards of focus towards protecting patient safety, well-being, rights and data integrity.",
@@ -129,7 +129,7 @@ class ServicesCatalog
                 'title' => 'Medical Monitoring',
                 'subtitle' => 'Dedicated Medical & Safety Oversight Across Study Phases',
                 'icon' => 'icon-safety',
-                'image' => 'image/section/img-services-details-3.jpg',
+                'image' => 'image/services/medical-monitoring.jpg',
                 'short_desc' => 'Medical development planning, safety management, SEC presentations, and MedDRA/ATC coding.',
                 'paragraphs' => [
                     'Clineva provides experienced medical monitors who work closely with sponsors, investigators, and regulatory authorities to oversee clinical development strategy, evaluate emerging safety and efficacy trends, and protect trial participants.',
@@ -162,7 +162,7 @@ class ServicesCatalog
                 'title' => 'Quality Assurance',
                 'subtitle' => 'Ongoing Compliance Assessments & GCP Audits',
                 'icon' => 'icon-lock',
-                'image' => 'image/section/img-section-why-p-about.jpg',
+                'image' => 'image/services/quality-assurance.jpg',
                 'short_desc' => 'Independent internal, project, vendor, and pre-inspection audits ensuring GCP compliance.',
                 'paragraphs' => [
                     'We have quality assurance auditors who are engaged in ongoing quality and compliance assessments of all the services we offer for your clinical studies. In particular, we regularly conduct internal process audits to ensure compliance with applicable good clinical practices, standard operating procedures, vendor qualifications, and commitments to clients – all of these are for the purpose of consistently ensuring the quality of our services remains at the highest level.',
@@ -189,7 +189,7 @@ class ServicesCatalog
                 'title' => 'Medical Writing',
                 'subtitle' => 'Regulatory-Ready Scientific & Clinical Documentation',
                 'icon' => 'icon-file-word',
-                'image' => 'image/department-item/department-item-1.jpg',
+                'image' => 'image/services/medical-writing.jpg',
                 'short_desc' => 'Protocols, ICF/CRF/PIS, CSRs, Briefing Books, eCTD clinical summaries, and safety narratives.',
                 'paragraphs' => [
                     'Medical Writing Services at Clineva is uniquely qualified to help you compile, organize, write, edit, and produce a wide range of medical and scientific documentation required to support your clinical development programs.',
@@ -219,7 +219,7 @@ class ServicesCatalog
                 'title' => 'eTMF Management',
                 'subtitle' => 'Electronic Trial Master File, e-Archiving & Data Storage Solutions',
                 'icon' => 'icon-file-pdf',
-                'image' => 'image/department-item/department-item-2.jpg',
+                'image' => 'image/services/etmf-management.jpg',
                 'short_desc' => 'Inspection-ready eTMF solutions covering scanning, electronic processing, remapping, and archiving.',
                 'paragraphs' => [
                     'Clineva is a specialist provider of electronic trial master file (eTMF) solutions and other support services to the global clinical research market; we offer a unique combination of technology, quality and services that deliver a range of flexible, targeted solutions to the clinical research industry. The company promotes TMF excellence by focusing on efficient management of clinical trial documents, both paper and electronic documents.',
@@ -259,7 +259,7 @@ class ServicesCatalog
                 'title' => 'Regulatory Affairs',
                 'subtitle' => 'Navigating DCGI, FDA, EMA & Global Regulatory Requirements',
                 'icon' => 'icon-globe',
-                'image' => 'image/department-item/department-item-3.jpg',
+                'image' => 'image/services/regulatory-affairs.jpg',
                 'short_desc' => 'Comprehensive regulatory dossier compilation, authority communication, and IP import/export management.',
                 'paragraphs' => [
                     'Clineva Regulatory team provides comprehensive support for our Sponsors/Clients to overcome the hurdles linked with the requirements of the DCGI, FDA, EMA and Other Regulatory Bodies.',
@@ -295,7 +295,7 @@ class ServicesCatalog
                 'title' => 'Statistical Services',
                 'subtitle' => 'Biostatistical Analysis, SAP & Regulatory Reporting',
                 'icon' => 'icon-advance',
-                'image' => 'image/department-item/department-item-4.jpg',
+                'image' => 'image/services/statistical-services.jpg',
                 'short_desc' => 'Expert preparation and review of SAPs, TLFs, and statistical significance analysis for trials.',
                 'paragraphs' => [
                     'Clineva provides dedicated biostatistical services for clinical trials, transforming complex clinical datasets into scientifically rigorous, audit-ready insights that support regulatory submissions and clinical decision-making.',
@@ -321,7 +321,7 @@ class ServicesCatalog
                 'title' => 'CRO Selection',
                 'subtitle' => 'GCP & GLP Qualification Audits for BA/BE Partners',
                 'icon' => 'icon-cutting-edge',
-                'image' => 'image/department-item/department-item-5.jpg',
+                'image' => 'image/services/cro-selection.jpg',
                 'short_desc' => 'Independent CRO qualification audits per GCP, GLP, and global regulatory mandates.',
                 'paragraphs' => [
                     'We offer CRO Qualification services which help clients across the globe select dependable bioequivalence partners. Our qualified, trained, and experienced Auditors perform Qualification Audits as per GCP, GLP and other regulatory requirements. Our team is fully capable of qualifying CROs for BA/BE Services.',
@@ -348,7 +348,7 @@ class ServicesCatalog
                 'title' => 'BA/BE Medical Writing',
                 'subtitle' => 'Fine-Quality Documentation Delivered Ahead of Timelines',
                 'icon' => 'icon-file-word',
-                'image' => 'image/department-item/department-item-6.jpg',
+                'image' => 'image/services/babe-medical-writing.jpg',
                 'short_desc' => 'BA/BE protocols, IBs, CRFs, ICFs, SOPs, WPDs, and CSRs with rigorous quality review.',
                 'paragraphs' => [
                     'Medical writing is an integral part of our work. Clineva offers medical writing services for bioavailability/bioequivalence (BA/BE) studies which includes study protocol, investigator brochure, CRF, ICF, SOPs, work-practice documents (WPDs) and Clinical Study Report.',
@@ -377,7 +377,7 @@ class ServicesCatalog
                 'title' => 'Study Monitoring',
                 'subtitle' => 'Independent BA/BE Oversight for Subject Safety & Valid Data',
                 'icon' => 'icon-eye',
-                'image' => 'image/portfolio-item/portfolio-item-1.jpg',
+                'image' => 'image/services/study-monitoring.jpg',
                 'short_desc' => 'Qualified monitors overseeing BA/BE clinical & bioanalytical execution worldwide.',
                 'paragraphs' => [
                     'We offer various clinical study monitoring services which help clients across the globe maintain strict oversight over their bioavailability and bioequivalence trials. Our qualified, trained, and experienced monitors conduct dedicated clinical study monitoring for Bioavailability/Bioequivalence (BA/BE) studies.',
@@ -406,7 +406,7 @@ class ServicesCatalog
                 'title' => 'BA/BE Regulatory Affairs',
                 'subtitle' => 'Timely BA/BE Approvals & Import/Export Management',
                 'icon' => 'icon-globe',
-                'image' => 'image/portfolio-item/portfolio-item-2.jpg',
+                'image' => 'image/section/img-services-details-1.jpg',
                 'short_desc' => 'Regulatory packages, DCGI/FDA/EMA follow-ups, Ethics Committee filings, and IP logistics for BA/BE.',
                 'paragraphs' => [
                     'Clineva Regulatory team provides specialized support for Bioavailability and Bioequivalence (BA/BE) Sponsors to navigate DCGI, FDA, EMA, and international regulatory pathways without approval delays.',
@@ -433,7 +433,7 @@ class ServicesCatalog
                 'title' => 'GCP and GLP Audit',
                 'subtitle' => 'Root-Cause Risk Assessment & Regulatory Audit Excellence',
                 'icon' => 'icon-safety',
-                'image' => 'image/portfolio-item/portfolio-item-3.jpg',
+                'image' => 'image/section/img-section-lab-h1.jpg',
                 'short_desc' => 'System, Facility, GAP, For-Cause, and Regulatory Compliance Audits across CROs and pharma.',
                 'paragraphs' => [
                     'We offer a wide range of audit services which help contract research organizations, clinical research organizations, and the pharmaceutical industry achieve stronger commitment with quality output.',
@@ -461,7 +461,7 @@ class ServicesCatalog
                 'title' => 'Medico-Marketing Services',
                 'subtitle' => 'Scientific Communications, Brand Activations & Global Launch Assets',
                 'icon' => 'icon-rocket-launch',
-                'image' => 'image/portfolio-item/portfolio-item-4.jpg',
+                'image' => 'image/services/medico-marketing-services.jpg',
                 'short_desc' => 'Launch campaigns, advisory boards, monographs, e-detailing, 2D/3D animations, and conference stalls.',
                 'paragraphs' => [
                     'Our medical affairs team here at Clineva delivers your marketing teams core essentials—right from conceptualizing product launch campaigns and brand activations to scientific content development and complete conference execution across the globe.',
