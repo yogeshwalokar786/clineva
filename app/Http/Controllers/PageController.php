@@ -162,11 +162,13 @@ class PageController extends Controller
             'email' => ['required', 'email', 'max:191'],
         ]);
 
+        $email = strtolower(trim($validated['email']));
+
         try {
             if (\Illuminate\Support\Facades\Schema::hasTable('subscribers')) {
-                \Illuminate\Support\Facades\DB::table('subscribers')->updateOrInsert(
-                    ['email' => strtolower(trim($validated['email']))],
-                    ['updated_at' => now(), 'created_at' => now()]
+                \App\Models\Subscriber::updateOrCreate(
+                    ['email' => $email],
+                    ['status' => 'active', 'ip_address' => $request->ip()]
                 );
             }
         } catch (\Throwable $e) {

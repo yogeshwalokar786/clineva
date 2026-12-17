@@ -1016,6 +1016,20 @@
                     <span style="margin-left: auto; background: #EF4444; color: #fff; font-size: 11px; padding: 2px 7px; border-radius: 999px; font-weight: 700;">{{ $unreadInquiriesCount }}</span>
                 @endif
             </a>
+            <a href="{{ route('admin.subscribers.index') }}" class="nav-link {{ request()->routeIs('admin.subscribers.*') ? 'active' : '' }}">
+                <i class="icon-envelope"></i>
+                <span>Newsletter Emails</span>
+                @php
+                    try {
+                        $subscribersCount = \Illuminate\Support\Facades\Schema::hasTable('subscribers') ? \App\Models\Subscriber::count() : 0;
+                    } catch (\Throwable $e) {
+                        $subscribersCount = 0;
+                    }
+                @endphp
+                @if($subscribersCount > 0)
+                    <span style="margin-left: auto; background: rgba(0, 126, 138, 0.15); color: var(--primary); font-size: 11px; padding: 2px 7px; border-radius: 999px; font-weight: 700;">{{ $subscribersCount }}</span>
+                @endif
+            </a>
 
             <div class="nav-section-title">Configuration</div>
             <a href="{{ route('admin.settings.index') }}" class="nav-link {{ request()->routeIs('admin.settings.*') ? 'active' : '' }}">

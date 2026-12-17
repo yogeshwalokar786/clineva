@@ -88,6 +88,11 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::post('inquiries/{inquiry}/status', [\App\Http\Controllers\Admin\ContactInquiryController::class, 'updateStatus'])->name('inquiries.status');
         Route::delete('inquiries/{inquiry}', [\App\Http\Controllers\Admin\ContactInquiryController::class, 'destroy'])->name('inquiries.destroy');
 
+        // Newsletter Subscribers Management
+        Route::get('subscribers', [\App\Http\Controllers\Admin\SubscriberController::class, 'index'])->name('subscribers.index');
+        Route::get('subscribers/export', [\App\Http\Controllers\Admin\SubscriberController::class, 'exportCsv'])->name('subscribers.export');
+        Route::delete('subscribers/{subscriber}', [\App\Http\Controllers\Admin\SubscriberController::class, 'destroy'])->name('subscribers.destroy');
+
         // Dynamic Policy Pages Management
         Route::resource('policy-pages', \App\Http\Controllers\Admin\PolicyPageController::class)->except(['show']);
         Route::post('policy-pages/{policy_page}/toggle', [\App\Http\Controllers\Admin\PolicyPageController::class, 'toggle'])->name('policy-pages.toggle');
