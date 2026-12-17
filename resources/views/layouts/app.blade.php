@@ -28,26 +28,37 @@
     @endif
 
     <!-- Global Structured JSON-LD Schema -->
-    <script type="application/ld+json">
-    {
-        "@@context": "https://schema.org",
-        "@@type": "MedicalOrganization",
-        "name": "{{ $siteSettings['site_name'] ?? 'Clineva Research Laboratories' }}",
-        "url": "{{ url('/') }}",
-        "logo": "{{ asset('image/logo/logo-main.png') }}",
-        "description": "{{ $siteSettings['footer_description'] ?? 'Clineva Research Laboratories is a premier global Clinical Research Organization (CRO).' }}",
-        "telephone": "{{ $siteSettings['contact_phone'] ?? '+91 9870484499' }}",
-        "email": "{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}",
-        "address": {
-            "@@type": "PostalAddress",
-            "streetAddress": "{{ $siteSettings['contact_address'] ?? 'Shop No.: 10, Patidar Complex, Kannawmar Nagar (2), Vikhroli (East), Mumbai 400083' }}",
-            "addressLocality": "Navi Mumbai",
-            "addressRegion": "Maharashtra",
-            "postalCode": "400083",
-            "addressCountry": "IN"
+    @php
+        $schemaSocials = array_values(array_filter([
+            $siteSettings['social_facebook'] ?? null,
+            $siteSettings['social_twitter'] ?? null,
+            $siteSettings['social_linkedin'] ?? null,
+            $siteSettings['social_instagram'] ?? null,
+            $siteSettings['social_youtube'] ?? null,
+        ]));
+        $orgSchema = [
+            '@context' => 'https://schema.org',
+            '@type' => 'MedicalOrganization',
+            'name' => $siteSettings['site_name'] ?? 'Clineva Research Laboratories',
+            'url' => url('/'),
+            'logo' => asset('image/logo/logo-main.png'),
+            'description' => $siteSettings['footer_description'] ?? 'Clineva Research Laboratories is a premier global Clinical Research Organization (CRO).',
+            'telephone' => $siteSettings['contact_phone'] ?? '+91 9870484499',
+            'email' => $siteSettings['contact_email'] ?? 'info@clineva.in',
+            'address' => [
+                '@type' => 'PostalAddress',
+                'streetAddress' => $siteSettings['contact_address'] ?? 'Shop No.: 10, Patidar Complex, Kannawmar Nagar (2), Vikhroli (East), Mumbai 400083',
+                'addressLocality' => 'Mumbai',
+                'addressRegion' => 'Maharashtra',
+                'postalCode' => '400083',
+                'addressCountry' => 'IN',
+            ],
+        ];
+        if (!empty($schemaSocials)) {
+            $orgSchema['sameAs'] = $schemaSocials;
         }
-    }
-    </script>
+    @endphp
+    <script type="application/ld+json">{!! json_encode($orgSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
 
     <!-- Mobile Specific Metas -->
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
@@ -883,8 +894,10 @@
                 <!-- 3. Bottom Bar: Copyright & Dynamic Policies -->
                 <div class="clineva-proper-footer-bottom">
                     <div class="flex align-items-center justify-content-between flex-wrap gap-3">
-                        <div class="clineva-copyright-text">
-                            {{ $siteSettings['copyright_text'] ?? ('© ' . date('Y') . ' Clineva Research Laboratories. All rights reserved.') }}
+                        <div class="clineva-copyright-text" style="display: flex; align-items: center; flex-wrap: wrap; gap: 10px;">
+                            <span>{{ $siteSettings['copyright_text'] ?? ('© ' . date('Y') . ' Clineva Research Laboratories. All rights reserved.') }}</span>
+                            <span style="color: #475569;">•</span>
+                            <span>Developed by <strong style="color: #E2E8F0; font-weight: 600;">Bluebase Technologies</strong></span>
                         </div>
                         <ul class="clineva-bottom-policies flex align-items-center flex-wrap">
                             <li><a href="{{ route('policy.show', ['slug' => 'privacy-policy']) }}">Privacy Policy</a></li>
