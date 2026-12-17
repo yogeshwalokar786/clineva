@@ -460,86 +460,137 @@
                         <div class="wave"></div>
                     </a>
                 </div>
-                <form id="contactform" class="form-contact-us" method="POST" action="javascript:void(0)">
-                    
+                <div class="form-contact-us clineva-contact-form-card" style="max-width: 1180px; margin-left: auto; margin-right: auto; padding: 44px 42px; position: relative; z-index: 3;">
                     <div class="heading-form text-center mb-30">
                         <div class="title text-anime">
                             Make an Appointment
                         </div>
-                        <div class="desc text-anime">Booking an appointment with our healthcare professionals</div>
+                        <div class="desc text-anime" style="color: #64748B;">
+                            Share your project details below and our specialists will get back to you promptly.
+                        </div>
                     </div>
 
-                    <div class="cols mb-20 g-30 rg-20">
-                        <fieldset class="item">
-                            <i class="icon-user"></i>
-                            <input type="text" name="name" id="name" placeholder="Name" required>
-                        </fieldset>
+                    @if(session('contact_success'))
+                        <div class="mb-4 p-3 rounded-3" style="background: rgba(16, 185, 129, 0.1); border: 1px solid #10B981; color: #065F46; font-size: 14.5px;">
+                            <strong>✓ Message Sent!</strong> {{ session('contact_success') }}
+                        </div>
+                    @endif
 
-                        <fieldset class="item">
-                            <i class="icon-envelope"></i>
-                            <input type="email" name="mail" id="mail" placeholder="Email Address" required>
-                        </fieldset>
-
-                        <fieldset class="item">
-                            <i class="icon-phone-volume-2"></i>
-                            <input type="number" name="phone" id="phone" placeholder="Phone no" required>
-                        </fieldset>
-
-                        <fieldset class="item">
-                            <i class="icon-calendar-day"></i>
-                            <input type="text" name="date" id="datepicker" class="date-input" placeholder="Date & Time" required>
-                        </fieldset>
-
-                        <fieldset class="item">
-                            <div class="nice-select">
-                                <i class="icon-stethoscope"></i>
-                                <span class="current caption-1">Department</span>
-                                <ul class="list">
-                                    <li class="option option-all">
-                                        Department
-                                    </li>
-                                    <li class="option">
-                                        Department 1
-                                    </li>
-                                    <li class="option">
-                                        Department 2
-                                    </li>
-                                </ul>
+                    <form id="homeContactForm" action="{{ route('contact.submit') }}" method="POST">
+                        @csrf
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="clineva-field-label" for="home_contact_name">Full Name *</label>
+                                <input type="text" id="home_contact_name" name="name" class="clineva-minimal-input" placeholder="Your full name" required value="{{ old('name') }}">
+                                @error('name') <span class="text-danger small">{{ $message }}</span> @enderror
                             </div>
-                        </fieldset>
-
-                        <fieldset class="item">
-
-                            <div class="nice-select">
-                                <i class="icon-user-doctor"></i>
-                                <span class="current caption-1">Doctors</span>
-                                <ul class="list">
-                                    <li class="option option-all">
-                                        Doctors
-                                    </li>
-                                    <li class="option">
-                                        Doctors 1
-                                    </li>
-                                    <li class="option">
-                                        Doctors 2
-                                    </li>
-                                </ul>
+                            <div class="col-md-6">
+                                <label class="clineva-field-label" for="home_contact_email">Email Address *</label>
+                                <input type="email" id="home_contact_email" name="email" class="clineva-minimal-input" placeholder="you@company.com" required value="{{ old('email') }}">
+                                @error('email') <span class="text-danger small">{{ $message }}</span> @enderror
                             </div>
-                        </fieldset>
-                    </div>
-                    <div class="cols g-30 align-items-start">
-                        <fieldset class="item-textarea">
-                            <i class="icon-envelope-2"></i>
-                            <textarea name="message" id="message" placeholder="Write message..." required></textarea>
-                        </fieldset>
+                            <div class="col-md-6">
+                                <label class="clineva-field-label" for="home_contact_phone">Phone Number *</label>
+                                <input type="tel" id="home_contact_phone" name="phone" class="clineva-minimal-input" placeholder="+91 98704 84499" required value="{{ old('phone') }}">
+                                @error('phone') <span class="text-danger small">{{ $message }}</span> @enderror
+                            </div>
+                            <div class="col-md-6">
+                                <label class="clineva-field-label" for="home_contact_company">Company / Organization</label>
+                                <input type="text" id="home_contact_company" name="company" class="clineva-minimal-input" placeholder="Pharmaceutical / Biotech / CRO" value="{{ old('company') }}">
+                            </div>
+                            <div class="col-12">
+                                <label class="clineva-field-label" for="home_contact_service">Service of Interest</label>
+                                <select id="home_contact_service" name="service" class="clineva-minimal-select">
+                                    <option value="">Select a service (Optional)</option>
+                                    <option value="Clinical Operations" {{ old('service') == 'Clinical Operations' ? 'selected' : '' }}>Clinical Trials — Clinical Operations</option>
+                                    <option value="Project Management" {{ old('service') == 'Project Management' ? 'selected' : '' }}>Clinical Trials — Project Management</option>
+                                    <option value="Clinical Trial Monitoring" {{ old('service') == 'Clinical Trial Monitoring' ? 'selected' : '' }}>Clinical Trials — Clinical Trial Monitoring</option>
+                                    <option value="Medical Monitoring" {{ old('service') == 'Medical Monitoring' ? 'selected' : '' }}>Clinical Trials — Medical Monitoring</option>
+                                    <option value="Quality Assurance" {{ old('service') == 'Quality Assurance' ? 'selected' : '' }}>Clinical Trials — Quality Assurance</option>
+                                    <option value="Medical Writing" {{ old('service') == 'Medical Writing' ? 'selected' : '' }}>Clinical Trials — Medical Writing</option>
+                                    <option value="eTMF Management" {{ old('service') == 'eTMF Management' ? 'selected' : '' }}>Clinical Trials — eTMF Management</option>
+                                    <option value="Regulatory Affairs" {{ old('service') == 'Regulatory Affairs' ? 'selected' : '' }}>Clinical Trials — Regulatory Affairs</option>
+                                    <option value="Statistical Services" {{ old('service') == 'Statistical Services' ? 'selected' : '' }}>Clinical Trials — Statistical Services</option>
+                                    <option value="BA/BE Services" {{ old('service') == 'BA/BE Services' ? 'selected' : '' }}>BA/BE Services (CRO Selection / Monitoring / Audits)</option>
+                                    <option value="Medico-Marketing" {{ old('service') == 'Medico-Marketing' ? 'selected' : '' }}>Medical Affairs &amp; Medico-Marketing</option>
+                                    <option value="General Inquiry" {{ old('service') == 'General Inquiry' ? 'selected' : '' }}>General Inquiry</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="clineva-field-label" for="home_contact_message">Message *</label>
+                                <textarea id="home_contact_message" name="message" class="clineva-minimal-textarea" placeholder="Write your message or study inquiry..." required>{{ old('message') }}</textarea>
+                                @error('message') <span class="text-danger small">{{ $message }}</span> @enderror
+                            </div>
+                            <div class="col-12 mt-3 text-center">
+                                <button type="submit" id="homeContactSubmitBtn" class="tf-btn" style="width: auto; min-width: 220px;">
+                                    <span>Send Message</span>
+                                    <i class="icon-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
 
-                        <button type="submit" class="tf-btn">
-                            <span>Submit now</span>
-                            <i class="icon-arrow-right"></i>
-                        </button>
-                    </div>
+                        <div id="homeContactSuccessAlert" class="mt-4 p-3 rounded-3 d-none" style="background: rgba(16, 185, 129, 0.1); border: 1px solid #10B981; color: #065F46; font-size: 14.5px;">
+                            <i class="icon-check me-2" style="color: #10B981;"></i>
+                            <span id="homeContactSuccessMsg">Thank you! Your message has been received. Our team will get back to you shortly.</span>
+                        </div>
+                    </form>
+                </div>
 
-                </form>
+                <script>
+                    document.addEventListener('DOMContentLoaded', function () {
+                        const form = document.getElementById('homeContactForm');
+                        const alertBox = document.getElementById('homeContactSuccessAlert');
+                        const submitBtn = document.getElementById('homeContactSubmitBtn');
+
+                        if (form && alertBox && submitBtn) {
+                            form.addEventListener('submit', function (e) {
+                                e.preventDefault();
+                                const originalBtnHtml = submitBtn.innerHTML;
+                                submitBtn.disabled = true;
+                                submitBtn.innerHTML = '<span>Sending Message...</span>';
+
+                                const formData = new FormData(form);
+
+                                fetch(form.action, {
+                                    method: 'POST',
+                                    headers: {
+                                        'X-Requested-With': 'XMLHttpRequest',
+                                        'Accept': 'application/json'
+                                    },
+                                    body: formData
+                                })
+                                .then(response => {
+                                    if (!response.ok) {
+                                        return response.json().then(err => { throw err; });
+                                    }
+                                    return response.json();
+                                })
+                                .then(data => {
+                                    alertBox.classList.remove('d-none');
+                                    if (data.message) {
+                                        document.getElementById('homeContactSuccessMsg').textContent = data.message;
+                                    }
+                                    form.reset();
+                                    submitBtn.disabled = false;
+                                    submitBtn.innerHTML = originalBtnHtml;
+                                    alertBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                                })
+                                .catch(error => {
+                                    submitBtn.disabled = false;
+                                    submitBtn.innerHTML = originalBtnHtml;
+                                    if (error && error.errors) {
+                                        const firstErr = Object.values(error.errors)[0][0];
+                                        alert(firstErr);
+                                    } else if (error && error.message) {
+                                        alert(error.message);
+                                    } else {
+                                        form.submit();
+                                    }
+                                });
+                            });
+                        }
+                    });
+                </script>
 
             </section>
 
