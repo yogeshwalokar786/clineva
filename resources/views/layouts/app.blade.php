@@ -708,6 +708,13 @@
                 position: relative;
                 z-index: 2;
             }
+            .clineva-footer-bottom-row {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 14px;
+            }
             .clineva-copyright-text {
                 font-size: 13px;
                 color: #94A3B8;
@@ -716,12 +723,17 @@
                 list-style: none;
                 padding: 0;
                 margin: 0;
-                gap: 12px;
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 8px 12px;
                 font-size: 13px;
             }
             .clineva-bottom-policies li a {
                 color: #94A3B8;
                 text-decoration: none;
+                white-space: nowrap;
                 transition: color 0.2s ease;
             }
             .clineva-bottom-policies li a:hover {
@@ -745,13 +757,19 @@
                 }
             }
             @media (max-width: 767px) {
-                .clineva-proper-footer-bottom .flex {
+                .clineva-footer-bottom-row {
                     flex-direction: column;
                     text-align: center;
-                    gap: 12px;
+                    gap: 14px;
+                }
+                .clineva-copyright-text {
+                    justify-content: center;
+                    gap: 6px 10px !important;
                 }
                 .clineva-bottom-policies {
+                    flex-direction: row !important;
                     justify-content: center;
+                    gap: 8px 10px;
                 }
             }
         </style>
@@ -910,13 +928,13 @@
 
                 <!-- 3. Bottom Bar: Copyright & Dynamic Policies -->
                 <div class="clineva-proper-footer-bottom">
-                    <div class="flex align-items-center justify-content-between flex-wrap gap-3">
+                    <div class="clineva-footer-bottom-row">
                         <div class="clineva-copyright-text" style="display: flex; align-items: center; flex-wrap: wrap; gap: 10px;">
                             <span>{{ $siteSettings['copyright_text'] ?? ('© ' . date('Y') . ' Clineva Research Laboratories. All rights reserved.') }}</span>
                             <span style="color: #475569;">•</span>
                             <span>Developed by <a href="https://bluebasetechnologies.com" target="_blank" rel="noopener noreferrer" style="color: #E2E8F0; font-weight: 600; text-decoration: none; transition: color 0.2s ease;" onmouseover="this.style.color='#38BDF8'" onmouseout="this.style.color='#E2E8F0'">Bluebase Technologies</a></span>
                         </div>
-                        <ul class="clineva-bottom-policies flex align-items-center flex-wrap">
+                        <ul class="clineva-bottom-policies">
                             <li><a href="{{ route('policy.show', ['slug' => 'privacy-policy']) }}">Privacy Policy</a></li>
                             <li class="policy-dot">•</li>
                             <li><a href="{{ route('policy.show', ['slug' => 'terms-conditions']) }}">Terms &amp; Conditions</a></li>
