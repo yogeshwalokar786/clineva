@@ -57,8 +57,25 @@
         if (!empty($schemaSocials)) {
             $orgSchema['sameAs'] = $schemaSocials;
         }
+        $websiteSchema = [
+            '@context' => 'https://schema.org',
+            '@type' => 'WebSite',
+            'name' => $siteSettings['site_name'] ?? 'Clineva Research Laboratories',
+            'url' => url('/'),
+            'publisher' => [
+                '@type' => 'Organization',
+                'name' => $siteSettings['site_name'] ?? 'Clineva Research Laboratories',
+                'url' => url('/'),
+            ],
+            'creator' => [
+                '@type' => 'Organization',
+                'name' => 'Bluebase Technologies',
+                'url' => 'https://bluebasetechnologies.com',
+            ],
+        ];
     @endphp
     <script type="application/ld+json">{!! json_encode($orgSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
+    <script type="application/ld+json">{!! json_encode($websiteSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}</script>
 
     <!-- Mobile Specific Metas -->
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
