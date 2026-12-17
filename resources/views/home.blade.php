@@ -730,7 +730,7 @@
                 <div class="tf-container">
                     <div class="heading-section mb-70 text-center">
                         <h6 class="sub-title mb-10 text-anime">
-                            Meet Our Clinical Research Team
+                            Meet Our Experts
                         </h6>
                         <h2 class="title text-anime">
                             Leading Clinical Research Professionals
