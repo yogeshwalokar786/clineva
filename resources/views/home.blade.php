@@ -764,11 +764,15 @@
                             </div>
                         </div>
                         <div class="col-lg-4 text-lg-end d-flex justify-content-lg-end align-items-center gap-2">
+                            <button type="button" class="testi-prev arrow-btn style-border" style="width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid #CBD5E1; background: #FFFFFF; color: #0A1C32; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.25s ease;" aria-label="Previous Testimonial">
+                                <i class="icon-arrow-left"></i>
                             <button type="button" class="testi-nav-btn testi-prev" aria-label="Previous Testimonial">
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <path d="M19 12H5M12 19l-7-7 7-7"/>
                                 </svg>
                             </button>
+                            <button type="button" class="testi-next arrow-btn style-border" style="width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid #CBD5E1; background: #FFFFFF; color: #0A1C32; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.25s ease;" aria-label="Next Testimonial">
+                                <i class="icon-arrow-right"></i>
                             <button type="button" class="testi-nav-btn testi-next" aria-label="Next Testimonial">
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -1101,138 +1105,6 @@
 
             <!-- Dynamic Sponsor Consultation CTA with Location & Map Widget -->
             @include('components.cta-section')
-
-            <div class="wg-brand tf-spacing-3 mx-30">
-                <div class="tf-marquee">
-                    <div class="marquee-wrapper">
-                        <div class="initial-child-container">
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-1.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-2.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-3.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-4.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-5.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-6.png') }}" alt="">
-                                </a>
-                            </div>
-                            <!-- 2 -->
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-1.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-2.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-3.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-4.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-5.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-6.png') }}" alt="">
-                                </a>
-                            </div>
-                            <!-- 3 -->
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-1.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-2.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-3.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-4.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-5.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-6.png') }}" alt="">
-                                </a>
-                            </div>
-                            <!-- 4 -->
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-1.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-2.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-3.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-4.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-5.png') }}" alt="">
-                                </a>
-                            </div>
-                            <div class="marquee-child-item">
-                                <a href="#" class="brand-item">
-                                    <img src="{{ asset('image/brand/brand-6.png') }}" alt="">
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
         </div>
 
 
