@@ -547,10 +547,10 @@
                 <div class="tf-container">
                     <div class="heading-section mb-70 text-center">
                         <h6 class="sub-title mb-10 text-anime">
-                            Meet Our Doctors
+                            Meet Our Clinical Research Team
                         </h6>
                         <h2 class="title text-anime">
-                            Leading Medical Professionals
+                            Leading Clinical Research Professionals
                             <br>at Your Service
                         </h2>
                     </div>
@@ -577,21 +577,9 @@
                                             Neurologist
                                         </a>
                                     </div>
-                                    <a href="#" class="image">
+                                    <a href="#" class="image" style="margin-bottom: 0;">
                                         <img src="{{ asset('image/team-item/team-item-1.jpg') }}" data-src="{{ asset('image/team-item/team-item-1.jpg') }}" alt="" class="lazyload">
                                     </a>
-                                    <div class="bottom-btn">
-                                        <a href="#" class="tf-btn style-small style-border hover-bg-red">
-                                            <span class="color-title">Make Appointment</span>
-                                            <i class="icon-arrow-right color-title"></i>
-                                        </a>
-                                    </div>
-                                    <ul class="post-social style-border">
-                                        <li><a href="#" class="icon-social"><i class="icon-facebook"></i></a></li>
-                                        <li><a href="#" class="icon-social"><i class="icon-twitter"></i></a></li>
-                                        <li><a href="#" class="icon-social"><i class="icon-linkedin2"></i></a></li>
-                                        <li><a href="#" class="icon-social"><i class="icon-instagram"></i></a></li>
-                                    </ul>
                                 </div>
                             </div>
                             <div class="swiper-slide">
@@ -604,21 +592,9 @@
                                             Senior Dentist
                                         </a>
                                     </div>
-                                    <a href="#" class="image">
+                                    <a href="#" class="image" style="margin-bottom: 0;">
                                         <img src="{{ asset('image/team-item/team-item-2.jpg') }}" data-src="{{ asset('image/team-item/team-item-2.jpg') }}" alt="" class="lazyload">
                                     </a>
-                                    <div class="bottom-btn">
-                                        <a href="#" class="tf-btn style-small style-border hover-bg-red">
-                                            <span class="color-title">Make Appointment</span>
-                                            <i class="icon-arrow-right color-title"></i>
-                                        </a>
-                                    </div>
-                                    <ul class="post-social style-border">
-                                        <li><a href="#" class="icon-social"><i class="icon-facebook"></i></a></li>
-                                        <li><a href="#" class="icon-social"><i class="icon-twitter"></i></a></li>
-                                        <li><a href="#" class="icon-social"><i class="icon-linkedin2"></i></a></li>
-                                        <li><a href="#" class="icon-social"><i class="icon-instagram"></i></a></li>
-                                    </ul>
                                 </div>
                             </div>
                             <div class="swiper-slide">
@@ -631,21 +607,9 @@
                                             Medicine Specialist
                                         </a>
                                     </div>
-                                    <a href="#" class="image">
+                                    <a href="#" class="image" style="margin-bottom: 0;">
                                         <img src="{{ asset('image/team-item/team-item-3.jpg') }}" data-src="{{ asset('image/team-item/team-item-3.jpg') }}" alt="" class="lazyload">
                                     </a>
-                                    <div class="bottom-btn">
-                                        <a href="#" class="tf-btn style-small style-border hover-bg-red">
-                                            <span class="color-title">Make Appointment</span>
-                                            <i class="icon-arrow-right color-title"></i>
-                                        </a>
-                                    </div>
-                                    <ul class="post-social style-border">
-                                        <li><a href="#" class="icon-social"><i class="icon-facebook"></i></a></li>
-                                        <li><a href="#" class="icon-social"><i class="icon-twitter"></i></a></li>
-                                        <li><a href="#" class="icon-social"><i class="icon-linkedin2"></i></a></li>
-                                        <li><a href="#" class="icon-social"><i class="icon-instagram"></i></a></li>
-                                    </ul>
                                 </div>
                             </div>
                             <div class="swiper-slide">
@@ -658,21 +622,9 @@
                                             Neuro Surgeon
                                         </a>
                                     </div>
-                                    <a href="#" class="image">
+                                    <a href="#" class="image" style="margin-bottom: 0;">
                                         <img src="{{ asset('image/team-item/team-item-4.jpg') }}" data-src="{{ asset('image/team-item/team-item-4.jpg') }}" alt="" class="lazyload">
                                     </a>
-                                    <div class="bottom-btn">
-                                        <a href="#" class="tf-btn style-small style-border hover-bg-red">
-                                            <span class="color-title">Make Appointment</span>
-                                            <i class="icon-arrow-right color-title"></i>
-                                        </a>
-                                    </div>
-                                    <ul class="post-social style-border">
-                                        <li><a href="#" class="icon-social"><i class="icon-facebook"></i></a></li>
-                                        <li><a href="#" class="icon-social"><i class="icon-twitter"></i></a></li>
-                                        <li><a href="#" class="icon-social"><i class="icon-linkedin2"></i></a></li>
-                                        <li><a href="#" class="icon-social"><i class="icon-instagram"></i></a></li>
-                                    </ul>
                                 </div>
                             </div>
                         </div>
