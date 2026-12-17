@@ -428,8 +428,8 @@
                                                 <span class="color-primary">+</span>
                                             </div>
                                             <p class="title-counter body-2 lh-30">
-                                                Experienced doctors
-                                                <br>at your service
+                                                Experienced, Research-Driven
+                                                <br>Experts.
                                             </p>
                                         </div>
                                     </div>
