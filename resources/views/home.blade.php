@@ -460,7 +460,7 @@
                         <div class="wave"></div>
                     </a>
                 </div>
-                <div class="form-contact-us clineva-contact-form-card" style="max-width: 1180px; margin-left: auto; margin-right: auto; padding: 44px 42px; position: relative; z-index: 3;">
+                <div class="form-contact-us clineva-contact-form-card" style="max-width: 1180px; height: auto; margin-left: auto; margin-right: auto; padding: 44px 42px; position: relative; z-index: 10;">
                     <div class="heading-form text-center mb-30">
                         <div class="title text-anime">
                             Contact Us.
