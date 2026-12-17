@@ -162,7 +162,7 @@
 
                     <div style="margin-top: 40px; padding-top: 24px; border-top: 1px solid #E2E8F0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;">
                         <div style="font-size: 13.5px; color: #64748B;">
-                            Questions regarding this document? Contact <a href="mailto:{{ $siteSettings['contact_email'] ?? 'priti.gotpagar@clineva.in' }}" style="color: #0077C8; font-weight: 700;">{{ $siteSettings['contact_email'] ?? 'priti.gotpagar@clineva.in' }}</a>
+                            Questions regarding this document? Contact <a href="mailto:{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}" style="color: #0077C8; font-weight: 700;">{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}</a>
                         </div>
                         <button type="button" onclick="window.print()" class="btn-read-lead" style="display: inline-flex; padding: 8px 18px; font-size: 13px;">
                             Print Document
@@ -202,7 +202,7 @@
                         Our compliance officers and QA managers are available to address confidentiality, study protocol agreements, and data privacy inquiries.
                     </p>
                     <div style="display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: #E2E8F0; margin-bottom: 18px;">
-                        <div>Email: <a href="mailto:{{ $siteSettings['contact_email'] ?? 'priti.gotpagar@clineva.in' }}" style="color: #38BDF8; font-weight: 700;">{{ $siteSettings['contact_email'] ?? 'priti.gotpagar@clineva.in' }}</a></div>
+                        <div>Email: <a href="mailto:{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}" style="color: #38BDF8; font-weight: 700;">{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}</a></div>
                         <div>Phone: <a href="tel:{{ $siteSettings['contact_phone'] ?? '+919870484499' }}" style="color: #FFFFFF; font-weight: 700;">{{ $siteSettings['contact_phone'] ?? '+91 9870484499' }}</a></div>
                     </div>
                     <a href="{{ route('contact') }}" class="btn-read-lead" style="display: block; text-align: center; background: #0077C8; color: #FFFFFF; border: none; padding: 10px 16px;">

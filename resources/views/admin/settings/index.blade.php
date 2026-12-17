@@ -79,7 +79,7 @@
 
             <div class="form-group" style="margin-bottom: 0;">
                 <label class="form-label">Headquarters Physical Address</label>
-                <textarea name="contact_address" rows="2" class="form-control">{{ old('contact_address', $settings['contact_address'] ?? 'D-318, Phase II, Turbhe MIDC, TTC Industrial Area, Navi Mumbai, Maharashtra 400705') }}</textarea>
+                <textarea name="contact_address" rows="2" class="form-control">{{ old('contact_address', $settings['contact_address'] ?? 'Shop No.: 10, Patidar Complex, Kannawmar Nagar (2), Vikhroli (East), Mumbai 400083') }}</textarea>
                 <span class="form-text">Appears on the Contact page, Footer address card, and regulatory schema.</span>
             </div>
         </div>
@@ -177,7 +177,7 @@
                 <div class="col-md-4">
                     <div class="form-group">
                         <label class="form-label">Facility Location Badge</label>
-                        <input type="text" name="cta_location_badge" value="{{ old('cta_location_badge', $settings['cta_location_badge'] ?? 'Turbhe MIDC, Navi Mumbai, India') }}" class="form-control">
+                        <input type="text" name="cta_location_badge" value="{{ old('cta_location_badge', $settings['cta_location_badge'] ?? 'Vikhroli (East), Mumbai, India') }}" class="form-control">
                     </div>
                 </div>
             </div>
@@ -210,13 +210,13 @@
 
             <div class="form-group">
                 <label class="form-label">Google Map Embed URL (iframe src)</label>
-                <input type="text" name="google_map_embed" value="{{ old('google_map_embed', $settings['google_map_embed'] ?? 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.8385078502014!2d73.01893427599026!3d19.070798952136015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c146e29788d7%3A0x6b44766ecad7f202!2sTurbhe%20MIDC%2C%20Navi%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin') }}" class="form-control">
+                <input type="text" name="google_map_embed" value="{{ old('google_map_embed', $settings['google_map_embed'] ?? 'https://maps.google.com/maps?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083&t=&z=15&ie=UTF8&iwloc=&output=embed') }}" class="form-control">
                 <span class="form-text">Paste the standard Google Maps iframe embed URL. Renders an interactive map widget on the Contact page &amp; Location card.</span>
             </div>
 
             <div class="form-group" style="margin-bottom: 0;">
                 <label class="form-label">Google Maps Directions Link</label>
-                <input type="url" name="google_map_directions_url" value="{{ old('google_map_directions_url', $settings['google_map_directions_url'] ?? 'https://maps.google.com/?q=D-318,+Phase+II,+Turbhe+MIDC,+TTC+Industrial+Area,+Navi+Mumbai,+Maharashtra+400705') }}" class="form-control">
+                <input type="url" name="google_map_directions_url" value="{{ old('google_map_directions_url', $settings['google_map_directions_url'] ?? 'https://maps.google.com/?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083') }}" class="form-control">
                 <span class="form-text">Direct Google Maps URL opened when visitors click "Get Directions".</span>
             </div>
         </div>

@@ -134,7 +134,7 @@
             <!-- Left: Headline, Subtitle & Action Buttons -->
             <div class="col-lg-7">
                 <span class="clineva-cta-badge">
-                    <i class="icon-location-dot"></i> {{ $siteSettings['cta_location_badge'] ?? 'Turbhe MIDC, Navi Mumbai, India' }}
+                    <i class="icon-location-dot"></i> {{ $siteSettings['cta_location_badge'] ?? 'Vikhroli (East), Mumbai, India' }}
                 </span>
                 
                 <h2 class="clineva-cta-title">
@@ -165,20 +165,20 @@
                         <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: #38BDF8; letter-spacing: 0.5px;">
                             <i class="icon-map-pin"></i> Research Headquarters
                         </span>
-                        <a href="{{ $siteSettings['google_map_directions_url'] ?? 'https://maps.google.com/?q=D-318,+Phase+II,+Turbhe+MIDC,+TTC+Industrial+Area,+Navi+Mumbai,+Maharashtra+400705' }}" target="_blank" rel="noopener" style="font-size: 12px; color: #FFFFFF; font-weight: 700; text-decoration: underline;">
+                        <a href="{{ $siteSettings['google_map_directions_url'] ?? 'https://maps.google.com/?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083' }}" target="_blank" rel="noopener" style="font-size: 12px; color: #FFFFFF; font-weight: 700; text-decoration: underline;">
                             Get Directions &rarr;
                         </a>
                     </div>
                     
                     <iframe class="clineva-map-frame" 
-                            src="{{ $siteSettings['google_map_embed'] ?? 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.8385078502014!2d73.01893427599026!3d19.070798952136015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c146e29788d7%3A0x6b44766ecad7f202!2sTurbhe%20MIDC%2C%20Navi%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin' }}" 
+                            src="{{ $siteSettings['google_map_embed'] ?? 'https://maps.google.com/maps?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083&t=&z=15&ie=UTF8&iwloc=&output=embed' }}" 
                             allowfullscreen="" 
                             loading="lazy" 
                             referrerpolicy="no-referrer-when-downgrade">
                     </iframe>
 
                     <div style="margin-top: 10px; font-size: 12px; color: #CBD5E1; line-height: 1.4;">
-                        {{ $siteSettings['contact_address'] ?? 'D-318, Phase II, Turbhe MIDC, TTC Industrial Area, Navi Mumbai, Maharashtra 400705' }}
+                        {{ $siteSettings['contact_address'] ?? 'Shop No.: 10, Patidar Complex, Kannawmar Nagar (2), Vikhroli (East), Mumbai 400083' }}
                     </div>
                 </div>
             </div>

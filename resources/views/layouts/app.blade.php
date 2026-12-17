@@ -37,13 +37,13 @@
         "logo": "{{ asset('image/logo/logo-main.png') }}",
         "description": "{{ $siteSettings['footer_description'] ?? 'Clineva Research Laboratories is a premier global Clinical Research Organization (CRO).' }}",
         "telephone": "{{ $siteSettings['contact_phone'] ?? '+91 9870484499' }}",
-        "email": "{{ $siteSettings['contact_email'] ?? 'priti.gotpagar@clineva.in' }}",
+        "email": "{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}",
         "address": {
             "@@type": "PostalAddress",
-            "streetAddress": "{{ $siteSettings['contact_address'] ?? 'D-318, Phase II, Turbhe MIDC, TTC Industrial Area' }}",
+            "streetAddress": "{{ $siteSettings['contact_address'] ?? 'Shop No.: 10, Patidar Complex, Kannawmar Nagar (2), Vikhroli (East), Mumbai 400083' }}",
             "addressLocality": "Navi Mumbai",
             "addressRegion": "Maharashtra",
-            "postalCode": "400705",
+            "postalCode": "400083",
             "addressCountry": "IN"
         }
     }
@@ -113,9 +113,9 @@
                             <span class="content"><span>Call:</span> {{ $siteSettings['contact_phone'] ?? '+91 9870484499' }}</span>
                         </a>
                         <span class="topbar-separator"></span>
-                        <a href="mailto:{{ $siteSettings['contact_email'] ?? 'priti.gotpagar@clineva.in' }}" class="topbar-item topbar-link">
+                        <a href="mailto:{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}" class="topbar-item topbar-link">
                             <span class="icon-wrap"><i class="icon-envelope"></i></span>
-                            <span class="content"><span>Email:</span> {{ $siteSettings['contact_email'] ?? 'priti.gotpagar@clineva.in' }}</span>
+                            <span class="content"><span>Email:</span> {{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}</span>
                         </a>
                     </div>
                 </div>
@@ -849,7 +849,7 @@
                                     <div class="card-icon"><i class="icon-location-dot"></i></div>
                                     <div style="flex: 1; min-width: 0;">
                                         <div class="card-title-text">Facility Location</div>
-                                        <div class="card-val-text">{{ $siteSettings['contact_address'] ?? 'D-318, Phase II, Turbhe MIDC, TTC Industrial Area, Navi Mumbai, Maharashtra 400705' }}</div>
+                                        <div class="card-val-text">{{ $siteSettings['contact_address'] ?? 'Shop No.: 10, Patidar Complex, Kannawmar Nagar (2), Vikhroli (East), Mumbai 400083' }}</div>
                                     </div>
                                 </div>
 
@@ -859,7 +859,7 @@
                                     <div style="flex: 1; min-width: 0;">
                                         <div class="card-title-text">Direct Inquiries</div>
                                         <div class="card-val-text">
-                                            <div><a href="mailto:{{ $siteSettings['contact_email'] ?? 'priti.gotpagar@clineva.in' }}">{{ $siteSettings['contact_email'] ?? 'priti.gotpagar@clineva.in' }}</a></div>
+                                            <div><a href="mailto:{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}">{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}</a></div>
                                             <div style="margin-top: 3px;"><a href="tel:{{ preg_replace('/[^0-9+]/', '', $siteSettings['contact_phone'] ?? '+919870484499') }}">{{ $siteSettings['contact_phone'] ?? '+91 9870484499' }}</a></div>
                                         </div>
                                     </div>
@@ -978,10 +978,10 @@
                     <div class="contact-mobile">
                         <h6 class="title-contact-mobile">Contact Info</h6>
                         <ul class="mb-15">
-                            <li class="content-contact-moblile"><i class="icon-location-dot2"></i> <a href="{{ route('contact') }}" class="caption-1">{{ $siteSettings['contact_address'] ?? 'D-318, Phase II, Turbhe MIDC, TTC Industrial Area, Navi Mumbai, Maharashtra 400705' }}</a>
+                            <li class="content-contact-moblile"><i class="icon-location-dot2"></i> <a href="{{ route('contact') }}" class="caption-1">{{ $siteSettings['contact_address'] ?? 'Shop No.: 10, Patidar Complex, Kannawmar Nagar (2), Vikhroli (East), Mumbai 400083' }}</a>
                             </li>
                             <li class="content-contact-moblile">
-                                <i class="icon-envelope"></i><a href="mailto:{{ $siteSettings['contact_email'] ?? 'priti.gotpagar@clineva.in' }}" class="caption-1">{{ $siteSettings['contact_email'] ?? 'priti.gotpagar@clineva.in' }}</a>
+                                <i class="icon-envelope"></i><a href="mailto:{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}" class="caption-1">{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}</a>
                             </li>
                             <li class="content-contact-moblile">
                                 <i class="icon-phone"></i><a href="tel:{{ preg_replace('/[^0-9+]/', '', $siteSettings['contact_phone'] ?? '+919870484499') }}" class="caption-1">{{ $siteSettings['contact_phone'] ?? '+91 9870484499' }}</a>

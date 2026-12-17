@@ -144,7 +144,7 @@
                                 </div>
                                 <div>
                                     <span class="info-label">Direct HR Contact</span>
-                                    <a href="mailto:priti.gotpagar@clineva.in">priti.gotpagar@clineva.in</a>
+                                    <a href="mailto:{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}">{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}</a>
                                     <a href="tel:+919870484499">+91 9870484499</a>
                                 </div>
                             </div>

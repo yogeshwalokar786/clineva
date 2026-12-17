@@ -56,7 +56,7 @@
                                 </div>
                                 <div>
                                     <span class="info-label">Facility Location</span>
-                                    <span class="info-value">{{ $siteSettings['contact_address'] ?? 'D-318, Phase II, Turbhe MIDC, TTC Industrial Area, Navi Mumbai, Maharashtra 400705' }}</span>
+                                    <span class="info-value">{{ $siteSettings['contact_address'] ?? 'Shop No.: 10, Patidar Complex, Kannawmar Nagar (2), Vikhroli (East), Mumbai 400083' }}</span>
                                 </div>
                             </div>
 
@@ -66,7 +66,7 @@
                                 </div>
                                 <div>
                                     <span class="info-label">Direct Communication</span>
-                                    <a href="mailto:{{ $siteSettings['contact_email'] ?? 'priti.gotpagar@clineva.in' }}">{{ $siteSettings['contact_email'] ?? 'priti.gotpagar@clineva.in' }}</a>
+                                    <a href="mailto:{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}">{{ $siteSettings['contact_email'] ?? 'info@clineva.in' }}</a>
                                     <a href="tel:{{ preg_replace('/[^0-9+]/', '', $siteSettings['contact_phone'] ?? '+919870484499') }}">{{ $siteSettings['contact_phone'] ?? '+91 9870484499' }}</a>
                                 </div>
                             </div>
@@ -188,13 +188,13 @@
                         <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; margin-bottom: 20px;">
                             <div>
                                 <span style="font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #0077C8; background: #F0F6FB; padding: 4px 12px; border-radius: 999px;">
-                                    <i class="icon-location-dot"></i> {{ $siteSettings['cta_location_badge'] ?? 'Turbhe MIDC, Navi Mumbai, India' }}
+                                    <i class="icon-location-dot"></i> {{ $siteSettings['cta_location_badge'] ?? 'Vikhroli (East), Mumbai, India' }}
                                 </span>
                                 <h3 style="font-size: 22px; font-weight: 800; color: #0F172A; margin: 8px 0 4px;">Visit Our Research Facilities</h3>
-                                <p style="font-size: 14px; color: #64748B; margin: 0;">{{ $siteSettings['contact_address'] ?? 'D-318, Phase II, Turbhe MIDC, TTC Industrial Area, Navi Mumbai, Maharashtra 400705' }}</p>
+                                <p style="font-size: 14px; color: #64748B; margin: 0;">{{ $siteSettings['contact_address'] ?? 'Shop No.: 10, Patidar Complex, Kannawmar Nagar (2), Vikhroli (East), Mumbai 400083' }}</p>
                             </div>
                             <div>
-                                <a href="{{ $siteSettings['google_map_directions_url'] ?? 'https://maps.google.com/?q=D-318,+Phase+II,+Turbhe+MIDC,+TTC+Industrial+Area,+Navi+Mumbai,+Maharashtra+400705' }}" target="_blank" rel="noopener" class="tf-btn" style="padding: 10px 22px; font-size: 13.5px;">
+                                <a href="{{ $siteSettings['google_map_directions_url'] ?? 'https://maps.google.com/?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083' }}" target="_blank" rel="noopener" class="tf-btn" style="padding: 10px 22px; font-size: 13.5px;">
                                     <span>Open in Google Maps</span>
                                     <i class="icon-arrow-right"></i>
                                 </a>
@@ -202,7 +202,7 @@
                         </div>
 
                         <div style="border-radius: 14px; overflow: hidden; border: 1px solid #E2E8F0; line-height: 0;">
-                            <iframe src="{{ $siteSettings['google_map_embed'] ?? 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.8385078502014!2d73.01893427599026!3d19.070798952136015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c146e29788d7%3A0x6b44766ecad7f202!2sTurbhe%20MIDC%2C%20Navi%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin' }}" 
+                            <iframe src="{{ $siteSettings['google_map_embed'] ?? 'https://maps.google.com/maps?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083&t=&z=15&ie=UTF8&iwloc=&output=embed' }}" 
                                     width="100%" 
                                     height="380" 
                                     style="border:0; width: 100%; display: block;" 

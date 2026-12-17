@@ -28,7 +28,7 @@ class Setting extends Model
     {
         return [
             'site_name' => 'Clineva Research Laboratories',
-            'contact_email' => 'priti.gotpagar@clineva.in',
+            'contact_email' => 'info@clineva.in',
             'contact_phone' => '+91 9870484499',
             'contact_address' => 'Shop No.: 10, Patidar Complex, Kannawmar Nagar (2), Vikhroli (East), Mumbai 400083',
             'working_hours' => 'Mon – Sat: 9:00 AM – 6:00 PM',
@@ -46,9 +46,9 @@ class Setting extends Model
             'cta_btn_text' => 'Schedule Sponsor Consultation',
             'cta_btn_url' => '/contact',
             'cta_secondary_btn_text' => 'Call Our Scientists',
-            'cta_location_badge' => 'Turbhe MIDC, Navi Mumbai, India',
-            'google_map_embed' => 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.8385078502014!2d73.01893427599026!3d19.070798952136015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c146e29788d7%3A0x6b44766ecad7f202!2sTurbhe%20MIDC%2C%20Navi%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin',
-            'google_map_directions_url' => 'https://maps.google.com/?q=D-318,+Phase+II,+Turbhe+MIDC,+TTC+Industrial+Area,+Navi+Mumbai,+Maharashtra+400705',
+            'cta_location_badge' => 'Vikhroli (East), Mumbai, India',
+            'google_map_embed' => 'https://maps.google.com/maps?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083&t=&z=15&ie=UTF8&iwloc=&output=embed',
+            'google_map_directions_url' => 'https://maps.google.com/?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083',
 
             // Dynamic Page SEO - Home
             'seo_home_title' => 'Clineva Research Laboratories - Leading Global CRO & BA/BE Services',
@@ -76,9 +76,9 @@ class Setting extends Model
             'seo_blog_keywords' => 'clinical research blog, CRO whitepapers, ICH-GCP updates, bioequivalence guidance, CDSCO regulatory news',
 
             // Dynamic Page SEO - Contact
-            'seo_contact_title' => 'Contact Us - Clineva Research Laboratories | Navi Mumbai Facility',
-            'seo_contact_description' => 'Get in touch with Clineva Research Laboratories for study inquiries, trial feasibility discussions, or regulatory consultations in Navi Mumbai, India.',
-            'seo_contact_keywords' => 'contact Clineva, clinical trial inquiry, CRO contact Navi Mumbai, sponsor consultation',
+            'seo_contact_title' => 'Contact Us - Clineva Research Laboratories | Mumbai Facility',
+            'seo_contact_description' => 'Get in touch with Clineva Research Laboratories for study inquiries, trial feasibility discussions, or regulatory consultations in Mumbai, India.',
+            'seo_contact_keywords' => 'contact Clineva, clinical trial inquiry, CRO contact Mumbai, sponsor consultation',
 
             // Global SEO Defaults
             'seo_global_robots' => 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1',
