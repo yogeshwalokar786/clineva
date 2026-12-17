@@ -897,7 +897,7 @@
                         <div class="clineva-copyright-text" style="display: flex; align-items: center; flex-wrap: wrap; gap: 10px;">
                             <span>{{ $siteSettings['copyright_text'] ?? ('© ' . date('Y') . ' Clineva Research Laboratories. All rights reserved.') }}</span>
                             <span style="color: #475569;">•</span>
-                            <span>Developed by <strong style="color: #E2E8F0; font-weight: 600;">Bluebase Technologies</strong></span>
+                            <span>Developed by <a href="https://bluebasetechnologies.com" target="_blank" rel="noopener noreferrer" style="color: #E2E8F0; font-weight: 600; text-decoration: none; transition: color 0.2s ease;" onmouseover="this.style.color='#38BDF8'" onmouseout="this.style.color='#E2E8F0'">Bluebase Technologies</a></span>
                         </div>
                         <ul class="clineva-bottom-policies flex align-items-center flex-wrap">
                             <li><a href="{{ route('policy.show', ['slug' => 'privacy-policy']) }}">Privacy Policy</a></li>
