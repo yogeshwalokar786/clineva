@@ -463,7 +463,7 @@
                 <div class="form-contact-us clineva-contact-form-card" style="max-width: 1180px; margin-left: auto; margin-right: auto; padding: 44px 42px; position: relative; z-index: 3;">
                     <div class="heading-form text-center mb-30">
                         <div class="title text-anime">
-                            Make an Appointment
+                            Contact Us.
                         </div>
                         <div class="desc text-anime" style="color: #64748B;">
                             Share your project details below and our specialists will get back to you promptly.
