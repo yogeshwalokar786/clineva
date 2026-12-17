@@ -681,9 +681,35 @@
                 </div>
             </section>
 
-                        <!-- Client & Sponsor Testimonials (Scrollable Modern Carousel - No Video / No Image) -->
-            <section class="section-testimonials h-1 tf-spacing-3" style="background: #F8FAFC; overflow: hidden;">
+            <!-- Client & Sponsor Testimonials (Scrollable Modern Carousel - No Video / No Image) -->
+            <section class="section-testimonials h-1">
                 <style>
+                    .section-testimonials.h-1 {
+                        background: #F8FAFC;
+                        padding: 88px 0;
+                        margin: 0;
+                        overflow: hidden;
+                        border-top: 1px solid #E2E8F0;
+                        border-bottom: 1px solid #E2E8F0;
+                    }
+                    .testi-header-row {
+                        display: flex;
+                        align-items: flex-end;
+                        justify-content: space-between;
+                        gap: 24px;
+                        margin-bottom: 40px;
+                        flex-wrap: wrap;
+                    }
+                    .testi-header-copy {
+                        flex: 1 1 540px;
+                        max-width: 720px;
+                    }
+                    .testi-nav-group {
+                        display: flex;
+                        align-items: center;
+                        gap: 10px;
+                        flex-shrink: 0;
+                    }
                     .testi-nav-btn {
                         width: 48px;
                         height: 48px;
@@ -732,13 +758,49 @@
                         box-shadow: none;
                         transform: none !important;
                     }
+                    .sw-testimonials-slider {
+                        padding: 8px 4px 14px;
+                        margin: -8px -4px 0;
+                    }
+                    .sw-testimonials-slider .swiper-wrapper {
+                        align-items: stretch;
+                    }
+                    .sw-testimonials-slider .swiper-slide {
+                        height: auto;
+                        display: flex;
+                    }
+                    .testi-card {
+                        width: 100%;
+                        background: #FFFFFF;
+                        border: 1px solid #E2E8F0;
+                        border-radius: 20px;
+                        padding: 32px 28px;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04);
+                        transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+                    }
+                    .testi-card:hover {
+                        transform: translateY(-4px);
+                        box-shadow: 0 12px 28px rgba(10, 28, 50, 0.08);
+                        border-color: #CBD5E1;
+                    }
+                    .sw-pagination-testi {
+                        position: static !important;
+                        margin-top: 28px !important;
+                        display: flex !important;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 8px;
+                    }
                     .sw-pagination-testi .swiper-pagination-bullet {
                         width: 10px;
                         height: 10px;
                         background: #94A3B8;
                         opacity: 0.5;
                         transition: all 0.25s ease;
-                        margin: 0 4px;
+                        margin: 0 !important;
                     }
                     .sw-pagination-testi .swiper-pagination-bullet-active {
                         width: 28px;
@@ -746,33 +808,38 @@
                         background: #0077C8 !important;
                         opacity: 1;
                     }
+                    @media (max-width: 991px) {
+                        .section-testimonials.h-1 {
+                            padding: 60px 0;
+                        }
+                        .testi-header-row {
+                            margin-bottom: 30px;
+                            gap: 18px;
+                        }
+                    }
                 </style>
                 <div class="tf-container">
-                    <div class="row align-items-end justify-content-between mb-50 g-30">
-                        <div class="col-lg-8">
-                            <div class="heading-section">
+                    <div class="testi-header-row">
+                        <div class="testi-header-copy">
+                            <div class="heading-section" style="margin-bottom: 0;">
                                 <div class="services-cat-badge" style="display: inline-flex; align-items: center; gap: 8px; padding: 5px 16px; background: rgba(0, 119, 200, 0.08); color: var(--primary); border-radius: 999px; font-size: 13px; font-weight: 700; margin-bottom: 12px;">
                                     <i class="icon-star" style="color: #F59E0B;"></i>
                                     <span>Sponsor &amp; Investigator Endorsements</span>
                                 </div>
-                                <h2 class="title text-anime">
+                                <h2 class="title text-anime" style="margin-bottom: 10px;">
                                     Trusted by Global Clinical Sponsors &amp; Innovators
                                 </h2>
-                                <p class="desc" style="max-width: 640px; margin: 10px 0 0; color: #64748B; font-size: 15px;">
+                                <p class="desc" style="max-width: 640px; margin: 0; color: #64748B; font-size: 15.5px; line-height: 1.65;">
                                     Real-world industry feedback on Clineva's protocol execution speed, regulatory audit readiness, and bioanalytical PK/PD data integrity.
                                 </p>
                             </div>
                         </div>
-                        <div class="col-lg-4 text-lg-end d-flex justify-content-lg-end align-items-center gap-2">
-                            <button type="button" class="testi-prev arrow-btn style-border" style="width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid #CBD5E1; background: #FFFFFF; color: #0A1C32; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.25s ease;" aria-label="Previous Testimonial">
-                                <i class="icon-arrow-left"></i>
+                        <div class="testi-nav-group">
                             <button type="button" class="testi-nav-btn testi-prev" aria-label="Previous Testimonial">
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <path d="M19 12H5M12 19l-7-7 7-7"/>
                                 </svg>
                             </button>
-                            <button type="button" class="testi-next arrow-btn style-border" style="width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid #CBD5E1; background: #FFFFFF; color: #0A1C32; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.25s ease;" aria-label="Next Testimonial">
-                                <i class="icon-arrow-right"></i>
                             <button type="button" class="testi-nav-btn testi-next" aria-label="Next Testimonial">
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <path d="M5 12h14M12 5l7 7-7 7"/>
@@ -780,9 +847,7 @@
                             </button>
                         </div>
                     </div>
-                </div>
 
-                <div class="tf-container">
                     <div class="swiper tf-swiper sw-testimonials-slider" data-swiper='{
                         "slidesPerView": 1,
                         "spaceBetween": 24,
@@ -805,7 +870,7 @@
                         <div class="swiper-wrapper">
                             <!-- Slide 1 -->
                             <div class="swiper-slide" style="height: auto;">
-                                <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 34px 28px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
+                                <div class="testi-card">
                                     <div>
                                         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
                                             <div class="rating flex" style="gap: 3px;">
@@ -840,7 +905,7 @@
 
                             <!-- Slide 2 -->
                             <div class="swiper-slide" style="height: auto;">
-                                <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 34px 28px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
+                                <div class="testi-card">
                                     <div>
                                         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
                                             <div class="rating flex" style="gap: 3px;">
@@ -875,7 +940,7 @@
 
                             <!-- Slide 3 -->
                             <div class="swiper-slide" style="height: auto;">
-                                <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 34px 28px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
+                                <div class="testi-card">
                                     <div>
                                         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
                                             <div class="rating flex" style="gap: 3px;">
@@ -910,7 +975,7 @@
 
                             <!-- Slide 4 -->
                             <div class="swiper-slide" style="height: auto;">
-                                <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 34px 28px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
+                                <div class="testi-card">
                                     <div>
                                         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
                                             <div class="rating flex" style="gap: 3px;">
@@ -945,7 +1010,7 @@
 
                             <!-- Slide 5 -->
                             <div class="swiper-slide" style="height: auto;">
-                                <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 34px 28px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
+                                <div class="testi-card">
                                     <div>
                                         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
                                             <div class="rating flex" style="gap: 3px;">
@@ -980,7 +1045,7 @@
 
                             <!-- Slide 6 -->
                             <div class="swiper-slide" style="height: auto;">
-                                <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 34px 28px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 20px rgba(10, 28, 50, 0.04); transition: transform 0.25s ease, box-shadow 0.25s ease;">
+                                <div class="testi-card">
                                     <div>
                                         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
                                             <div class="rating flex" style="gap: 3px;">
@@ -1014,7 +1079,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="sw-pagination-testi sw-pagination mt-35 justify-content-center" style="display: flex; gap: 8px;"></div>
+                    <div class="sw-pagination-testi sw-pagination"></div>
                 </div>
             </section>
 
