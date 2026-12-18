@@ -101,6 +101,10 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::resource('team', \App\Http\Controllers\Admin\TeamMemberController::class)->except(['show']);
         Route::post('team/{team}/toggle', [\App\Http\Controllers\Admin\TeamMemberController::class, 'toggle'])->name('team.toggle');
 
+        // Homepage Testimonials Management
+        Route::resource('testimonials', \App\Http\Controllers\Admin\TestimonialController::class)->except(['show']);
+        Route::post('testimonials/{testimonial}/toggle', [\App\Http\Controllers\Admin\TestimonialController::class, 'toggle'])->name('testimonials.toggle');
+
         // Dynamic Page SEO Management
         Route::get('seo', [\App\Http\Controllers\Admin\SeoController::class, 'index'])->name('seo.index');
         Route::post('seo', [\App\Http\Controllers\Admin\SeoController::class, 'update'])->name('seo.update');

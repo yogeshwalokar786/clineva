@@ -7,6 +7,7 @@ use Illuminate\Support\Facades\Schema;
 use App\Data\ServicesCatalog;
 use App\Models\BlogPost;
 use App\Models\TeamMember;
+use App\Models\Testimonial;
 
 class HomeController extends Controller
 {
@@ -35,6 +36,14 @@ class HomeController extends Controller
             $teamMembers = collect();
         }
 
+        try {
+            $testimonials = Schema::hasTable('testimonials')
+                ? Testimonial::active()->ordered()->get()
+                : collect();
+        } catch (\Throwable $e) {
+            $testimonials = collect();
+        }
+
         return view('home', compact(
             'categories',
             'clinicalServices',
@@ -42,7 +51,8 @@ class HomeController extends Controller
             'medicoMarketingServices',
             'allServices',
             'latestBlogs',
-            'teamMembers'
+            'teamMembers',
+            'testimonials'
         ));
     }
 }

@@ -56,7 +56,8 @@ INSERT INTO `migrations` (`id`, `migration`, `batch`) VALUES
 (10, '2026_11_14_000006_create_settings_table', 3),
 (11, '2026_11_14_000007_create_policy_pages_table', 3),
 (12, '2026_12_17_000008_create_subscribers_table', 4),
-(13, '2026_12_18_000009_create_team_members_table', 5);
+(13, '2026_12_18_000009_create_team_members_table', 5),
+(14, '2026_12_18_000010_create_testimonials_table', 6);
 
 -- --------------------------------------------------------
 -- Table structure for table `admins`
@@ -456,6 +457,25 @@ CREATE TABLE `team_members` (
   `name` varchar(255) NOT NULL,
   `designation` varchar(255) NOT NULL,
   `image` varchar(500) DEFAULT NULL,
+  `sort_order` int(11) NOT NULL DEFAULT 0,
+  `is_active` tinyint(1) NOT NULL DEFAULT 1,
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- --------------------------------------------------------
+-- Table structure for table `testimonials`
+-- --------------------------------------------------------
+DROP TABLE IF EXISTS `testimonials`;
+CREATE TABLE `testimonials` (
+  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  `author_name` varchar(255) NOT NULL,
+  `author_role` varchar(255) DEFAULT NULL,
+  `badge` varchar(100) DEFAULT NULL,
+  `headline` varchar(255) NOT NULL,
+  `quote` text NOT NULL,
+  `rating` tinyint(3) unsigned NOT NULL DEFAULT 5,
   `sort_order` int(11) NOT NULL DEFAULT 0,
   `is_active` tinyint(1) NOT NULL DEFAULT 1,
   `created_at` timestamp NULL DEFAULT NULL,

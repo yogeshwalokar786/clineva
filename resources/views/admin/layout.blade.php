@@ -993,6 +993,20 @@
                     <span style="margin-left: auto; background: rgba(0, 126, 138, 0.15); color: var(--primary); font-size: 11px; padding: 2px 7px; border-radius: 999px; font-weight: 700;">{{ $activeTeamCount }}</span>
                 @endif
             </a>
+            <a href="{{ route('admin.testimonials.index') }}" class="nav-link {{ request()->routeIs('admin.testimonials.*') ? 'active' : '' }}">
+                <i class="icon-star"></i>
+                <span>Testimonials</span>
+                @php
+                    try {
+                        $activeTestimonialsCount = \Illuminate\Support\Facades\Schema::hasTable('testimonials') ? \App\Models\Testimonial::where('is_active', true)->count() : 0;
+                    } catch (\Throwable $e) {
+                        $activeTestimonialsCount = 0;
+                    }
+                @endphp
+                @if($activeTestimonialsCount > 0)
+                    <span style="margin-left: auto; background: rgba(0, 126, 138, 0.15); color: var(--primary); font-size: 11px; padding: 2px 7px; border-radius: 999px; font-weight: 700;">{{ $activeTestimonialsCount }}</span>
+                @endif
+            </a>
 
             <div class="nav-section-title">Careers Portal</div>
             <a href="{{ route('admin.jobs.index') }}" class="nav-link {{ request()->routeIs('admin.jobs.*') ? 'active' : '' }}">
