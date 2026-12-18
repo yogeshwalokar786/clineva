@@ -52,6 +52,8 @@
         max-width: 620px;
     }
     .clineva-map-card {
+        width: 100%;
+        display: block;
         background: rgba(255, 255, 255, 0.06);
         border: 1px solid rgba(255, 255, 255, 0.15);
         border-radius: 16px;
@@ -64,11 +66,13 @@
         transform: translateY(-2px);
     }
     .clineva-map-frame {
-        width: 100%;
-        height: 190px;
-        border: 0;
+        width: 100% !important;
+        min-width: 100% !important;
+        max-width: 100% !important;
+        height: 200px !important;
+        border: 0 !important;
         border-radius: 10px;
-        display: block;
+        display: block !important;
     }
     .clineva-cta-actions {
         display: flex;
@@ -157,7 +161,7 @@
         }
         .clineva-map-frame {
             width: 100% !important;
-            height: 260px;
+            height: 260px !important;
             border-radius: 0;
         }
     }
@@ -216,9 +220,10 @@
                     <iframe class="clineva-map-frame" 
                             src="{{ $siteSettings['google_map_embed'] ?? 'https://maps.google.com/maps?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083&t=&z=15&ie=UTF8&iwloc=&output=embed' }}" 
                             width="100%"
+                            height="260"
+                            style="width: 100% !important; border: 0; display: block;"
                             allow="fullscreen"
                             allowfullscreen="" 
-                            loading="lazy" 
                             referrerpolicy="no-referrer-when-downgrade">
                     </iframe>
 

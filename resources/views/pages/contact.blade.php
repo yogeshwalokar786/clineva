@@ -183,8 +183,20 @@
 
             <!-- Dynamic Interactive Location Map Widget -->
             <div class="row mt-5">
-                <div class="col-12 wow fadeInUp" data-wow-delay=".3s">
+                <div class="col-12">
                     <style>
+                        .clineva-contact-map-wrap {
+                            width: 100%;
+                            display: block;
+                        }
+                        .clineva-contact-map-frame {
+                            width: 100% !important;
+                            min-width: 100% !important;
+                            max-width: 100% !important;
+                            height: 380px !important;
+                            display: block !important;
+                            border: 0 !important;
+                        }
                         @media (max-width: 767px) {
                             .clineva-contact-map-card {
                                 padding: 18px 0 0 !important;
@@ -205,7 +217,7 @@
                             }
                         }
                     </style>
-                    <div class="clineva-contact-map-card" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 28px; box-shadow: 0 10px 30px rgba(10, 28, 50, 0.05);">
+                    <div class="clineva-contact-map-card" style="width: 100%; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 28px; box-shadow: 0 10px 30px rgba(10, 28, 50, 0.05);">
                         <div class="clineva-contact-map-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; margin-bottom: 20px;">
                             <div>
                                 <span style="font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #0077C8; background: #F0F6FB; padding: 4px 12px; border-radius: 999px;">
@@ -227,10 +239,9 @@
                                     src="{{ $siteSettings['google_map_embed'] ?? 'https://maps.google.com/maps?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083&t=&z=15&ie=UTF8&iwloc=&output=embed' }}" 
                                     width="100%" 
                                     height="380" 
-                                    style="border:0; width: 100%; display: block;" 
+                                    style="border:0; width: 100% !important; min-width: 100% !important; display: block !important;" 
                                     allow="fullscreen"
                                     allowfullscreen="" 
-                                    loading="lazy" 
                                     referrerpolicy="no-referrer-when-downgrade">
                             </iframe>
                         </div>
