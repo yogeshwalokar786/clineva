@@ -464,6 +464,12 @@ CREATE TABLE `team_members` (
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+INSERT INTO `team_members` (`id`, `name`, `designation`, `image`, `sort_order`, `is_active`, `created_at`, `updated_at`) VALUES
+(1, 'Dr. Rajeshwar Deshmukh', 'Head of Clinical Operations', 'image/team-item/team-item-1.jpg', 1, 1, '2026-12-18 00:00:00', '2026-12-18 00:00:00'),
+(2, 'Dr. Siddharth Kulkarni', 'Principal Bioanalytical Scientist', 'image/team-item/team-item-2.jpg', 2, 1, '2026-12-18 00:00:00', '2026-12-18 00:00:00'),
+(3, 'Dr. Ananya Nair', 'Director, Regulatory Affairs & QA', 'image/team-item/team-item-3.jpg', 3, 1, '2026-12-18 00:00:00', '2026-12-18 00:00:00'),
+(4, 'Vikramaditya Rao', 'Lead Biostatistician & Data Mgmt', 'image/team-item/team-item-4.jpg', 4, 1, '2026-12-18 00:00:00', '2026-12-18 00:00:00');
+
 -- --------------------------------------------------------
 -- Table structure for table `testimonials`
 -- --------------------------------------------------------
@@ -482,6 +488,14 @@ CREATE TABLE `testimonials` (
   `updated_at` timestamp NULL DEFAULT NULL,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+INSERT INTO `testimonials` (`id`, `author_name`, `author_role`, `badge`, `headline`, `quote`, `rating`, `sort_order`, `is_active`, `created_at`, `updated_at`) VALUES
+(1, 'Dr. Rajesh Varma', 'VP, Clinical Operations • Global BioPharma', 'Phase II Oncology', 'Flawless Protocol Execution & High-Speed SDV', 'Clineva managed our Phase II multi-center clinical trial with exceptional precision. Site initiation was completed 3 weeks ahead of schedule, with real-time SDV and query resolution exceeding global audit benchmarks.', 5, 1, 1, '2026-12-18 00:00:00', '2026-12-18 00:00:00'),
+(2, 'Dr. Elena Montgomery', 'Director, Regulatory Affairs • EuroMed Therapies', 'CDSCO & GCP Audit', 'Uncompromising Quality & Regulatory Intelligence', 'Their Regulatory Affairs and Medical Writing teams streamlined our CDSCO dossier submissions and EC clearances effortlessly. Every ICH-GCP inspection passed with zero critical findings.', 5, 2, 1, '2026-12-18 00:00:00', '2026-12-18 00:00:00'),
+(3, 'Dr. Arun Kulkarni', 'Director, Clinical Pharmacology • Novasyn Labs', 'BA/BE & PK Assays', 'High-Throughput LC-MS/MS Bioanalysis on Schedule', 'Our complex generic BA/BE program required sensitive bioanalytical assay validation with rapid turnaround. Clineva''s method development, sample throughput, and statistical PK reporting were world-class and delivered on time.', 5, 3, 1, '2026-12-18 00:00:00', '2026-12-18 00:00:00'),
+(4, 'Dr. Marcus Vance', 'Chief Medical Officer • Celesta Therapeutics USA', 'Phase III Pivotal', 'Seamless Extension of Our Sponsor Team', 'From ethical committee submissions through database lock, Clineva''s clinical project managers operated as a seamless extension of our team. Protocol compliance and patient safety monitoring were second to none.', 5, 4, 1, '2026-12-18 00:00:00', '2026-12-18 00:00:00'),
+(5, 'Anjali Sharma', 'VP, Medical Affairs • Zenith Pharmaceuticals', 'Medico-Marketing', 'High-Impact Scientific Publications & Advisory', 'Beyond clinical monitoring, Clineva''s medico-marketing and medical writing experts crafted peer-reviewed abstracts and regional KOL symposium decks that accelerated our specialty therapeutic launch.', 5, 5, 1, '2026-12-18 00:00:00', '2026-12-18 00:00:00'),
+(6, 'Dr. David Holbrook', 'Senior Director, Pharmacovigilance • Nordic Biotech', 'Pharmacovigilance', 'Robust Safety Reporting & Expedited Filings', 'Clineva''s medical review and safety reporting infrastructure allowed our expedited SUSAR filings to proceed without a single query. Their 24/7 medical monitoring support is thoroughly reliable and CDSCO compliant.', 5, 6, 1, '2026-12-18 00:00:00', '2026-12-18 00:00:00');
 
 SET FOREIGN_KEY_CHECKS=1;
 COMMIT;
