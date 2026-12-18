@@ -3,8 +3,10 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Schema;
 use App\Data\ServicesCatalog;
 use App\Models\BlogPost;
+use App\Models\TeamMember;
 
 class HomeController extends Controller
 {
@@ -25,13 +27,22 @@ class HomeController extends Controller
             $latestBlogs = collect();
         }
 
+        try {
+            $teamMembers = Schema::hasTable('team_members')
+                ? TeamMember::active()->ordered()->get()
+                : collect();
+        } catch (\Throwable $e) {
+            $teamMembers = collect();
+        }
+
         return view('home', compact(
             'categories',
             'clinicalServices',
             'babeServices',
             'medicoMarketingServices',
             'allServices',
-            'latestBlogs'
+            'latestBlogs',
+            'teamMembers'
         ));
     }
 }

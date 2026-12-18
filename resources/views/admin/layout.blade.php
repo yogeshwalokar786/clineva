@@ -979,6 +979,20 @@
                 <i class="icon-globe"></i>
                 <span>Page SEO Manager</span>
             </a>
+            <a href="{{ route('admin.team.index') }}" class="nav-link {{ request()->routeIs('admin.team.*') ? 'active' : '' }}">
+                <i class="icon-stethoscope"></i>
+                <span>Team Members</span>
+                @php
+                    try {
+                        $activeTeamCount = \Illuminate\Support\Facades\Schema::hasTable('team_members') ? \App\Models\TeamMember::where('is_active', true)->count() : 0;
+                    } catch (\Throwable $e) {
+                        $activeTeamCount = 0;
+                    }
+                @endphp
+                @if($activeTeamCount > 0)
+                    <span style="margin-left: auto; background: rgba(0, 126, 138, 0.15); color: var(--primary); font-size: 11px; padding: 2px 7px; border-radius: 999px; font-weight: 700;">{{ $activeTeamCount }}</span>
+                @endif
+            </a>
 
             <div class="nav-section-title">Careers Portal</div>
             <a href="{{ route('admin.jobs.index') }}" class="nav-link {{ request()->routeIs('admin.jobs.*') ? 'active' : '' }}">

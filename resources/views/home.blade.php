@@ -688,6 +688,7 @@
 
             </section>
 
+            @if(isset($teamMembers) && $teamMembers->isNotEmpty())
             <section class="section-team h-1 tf-spacing-2">
                 <div class="tf-container">
                     <div class="heading-section mb-70 text-center">
@@ -712,71 +713,29 @@
                             }
                         }'>
                         <div class="swiper-wrapper">
+                            @foreach($teamMembers as $member)
                             <div class="swiper-slide">
                                 <div class="team-item hover-img px-mobile-sm">
                                     <div class="top-item">
                                         <h5 class="name-team">
-                                            <a href="#">Rafael D. Bratcher</a>
+                                            <a href="javascript:void(0)">{{ $member->name }}</a>
                                         </h5>
-                                        <a href="#" class="position">
-                                            Neurologist
+                                        <a href="javascript:void(0)" class="position">
+                                            {{ $member->designation }}
                                         </a>
                                     </div>
-                                    <a href="#" class="image" style="margin-bottom: 0;">
-                                        <img src="{{ asset('image/team-item/team-item-1.jpg') }}" data-src="{{ asset('image/team-item/team-item-1.jpg') }}" alt="" class="lazyload">
+                                    <a href="javascript:void(0)" class="image" style="margin-bottom: 0;">
+                                        <img src="{{ $member->image_url }}" data-src="{{ $member->image_url }}" alt="{{ $member->name }}" class="lazyload" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover;">
                                     </a>
                                 </div>
                             </div>
-                            <div class="swiper-slide">
-                                <div class="team-item hover-img px-mobile-sm">
-                                    <div class="top-item">
-                                        <h5 class="name-team">
-                                            <a href="#">Santiago K. Wilson</a>
-                                        </h5>
-                                        <a href="#" class="position">
-                                            Senior Dentist
-                                        </a>
-                                    </div>
-                                    <a href="#" class="image" style="margin-bottom: 0;">
-                                        <img src="{{ asset('image/team-item/team-item-2.jpg') }}" data-src="{{ asset('image/team-item/team-item-2.jpg') }}" alt="" class="lazyload">
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="swiper-slide">
-                                <div class="team-item hover-img px-mobile-sm">
-                                    <div class="top-item">
-                                        <h5 class="name-team">
-                                            <a href="#">Micheal C. Simmons</a>
-                                        </h5>
-                                        <a href="#" class="position">
-                                            Medicine Specialist
-                                        </a>
-                                    </div>
-                                    <a href="#" class="image" style="margin-bottom: 0;">
-                                        <img src="{{ asset('image/team-item/team-item-3.jpg') }}" data-src="{{ asset('image/team-item/team-item-3.jpg') }}" alt="" class="lazyload">
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="swiper-slide">
-                                <div class="team-item hover-img px-mobile-sm">
-                                    <div class="top-item">
-                                        <h5 class="name-team">
-                                            <a href="#">Columbus A. Davis</a>
-                                        </h5>
-                                        <a href="#" class="position">
-                                            Neuro Surgeon
-                                        </a>
-                                    </div>
-                                    <a href="#" class="image" style="margin-bottom: 0;">
-                                        <img src="{{ asset('image/team-item/team-item-4.jpg') }}" data-src="{{ asset('image/team-item/team-item-4.jpg') }}" alt="" class="lazyload">
-                                    </a>
-                                </div>
-                            </div>
+                            @endforeach
                         </div>
                     </div>
                     <div class="sw-pagination-team sw-pagination d-xl-none mt-15 justify-content-center"></div>
                 </div>
             </section>
+            @endif
 
             <!-- Client & Sponsor Testimonials (Scrollable Modern Carousel - No Video / No Image) -->
             <section class="section-testimonials h-1">

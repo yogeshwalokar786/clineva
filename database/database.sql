@@ -55,7 +55,8 @@ INSERT INTO `migrations` (`id`, `migration`, `batch`) VALUES
 (9, '2026_11_14_000005_create_blog_categories_table', 2),
 (10, '2026_11_14_000006_create_settings_table', 3),
 (11, '2026_11_14_000007_create_policy_pages_table', 3),
-(12, '2026_12_17_000008_create_subscribers_table', 4);
+(12, '2026_12_17_000008_create_subscribers_table', 4),
+(13, '2026_12_18_000009_create_team_members_table', 5);
 
 -- --------------------------------------------------------
 -- Table structure for table `admins`
@@ -444,6 +445,22 @@ CREATE TABLE `subscribers` (
   `updated_at` timestamp NULL DEFAULT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `subscribers_email_unique` (`email`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- --------------------------------------------------------
+-- Table structure for table `team_members`
+-- --------------------------------------------------------
+DROP TABLE IF EXISTS `team_members`;
+CREATE TABLE `team_members` (
+  `id` bigint(20) unsigned NOT NULL AUTO_INCREMENT,
+  `name` varchar(255) NOT NULL,
+  `designation` varchar(255) NOT NULL,
+  `image` varchar(500) DEFAULT NULL,
+  `sort_order` int(11) NOT NULL DEFAULT 0,
+  `is_active` tinyint(1) NOT NULL DEFAULT 1,
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 SET FOREIGN_KEY_CHECKS=1;

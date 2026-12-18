@@ -97,6 +97,10 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::resource('policy-pages', \App\Http\Controllers\Admin\PolicyPageController::class)->except(['show']);
         Route::post('policy-pages/{policy_page}/toggle', [\App\Http\Controllers\Admin\PolicyPageController::class, 'toggle'])->name('policy-pages.toggle');
 
+        // Homepage Team Members Management
+        Route::resource('team', \App\Http\Controllers\Admin\TeamMemberController::class)->except(['show']);
+        Route::post('team/{team}/toggle', [\App\Http\Controllers\Admin\TeamMemberController::class, 'toggle'])->name('team.toggle');
+
         // Dynamic Page SEO Management
         Route::get('seo', [\App\Http\Controllers\Admin\SeoController::class, 'index'])->name('seo.index');
         Route::post('seo', [\App\Http\Controllers\Admin\SeoController::class, 'update'])->name('seo.update');
