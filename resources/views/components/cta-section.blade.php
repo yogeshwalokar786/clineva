@@ -65,13 +65,20 @@
         border-color: rgba(56, 189, 248, 0.4);
         transform: translateY(-2px);
     }
-    .clineva-map-frame {
-        width: 100% !important;
-        min-width: 100% !important;
-        max-width: 100% !important;
-        height: 200px !important;
-        border: 0 !important;
+    .clineva-map-frame-box {
+        position: relative;
+        width: 100%;
+        height: 200px;
         border-radius: 10px;
+        overflow: hidden;
+    }
+    .clineva-map-frame {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100% !important;
+        height: 100% !important;
+        border: 0 !important;
         display: block !important;
     }
     .clineva-cta-actions {
@@ -119,53 +126,31 @@
     }
     @media (max-width: 991px) {
         .clineva-cta-block {
-            padding: 28px 20px;
+            padding: 32px 24px;
             margin: 30px 0;
         }
         .clineva-cta-title {
-            font-size: 24px;
+            font-size: 25px;
         }
-        .clineva-map-frame {
-            height: 240px;
+        .clineva-map-frame-box {
+            height: 220px;
         }
     }
-    @media (max-width: 767px) {
+    @media (max-width: 575px) {
         .clineva-cta-block {
-            padding: 24px 0 0;
+            padding: 24px 18px;
             border-radius: 16px;
             margin: 24px 0;
-        }
-        .clineva-cta-block .col-lg-7 {
-            padding-left: 16px !important;
-            padding-right: 16px !important;
-        }
-        .clineva-cta-block .col-lg-5 {
-            padding-left: 0 !important;
-            padding-right: 0 !important;
         }
         .clineva-cta-title {
             font-size: 22px;
         }
         .clineva-map-card {
-            padding: 14px 0 0;
-            border-radius: 0 0 16px 16px;
-            border-left: 0;
-            border-right: 0;
-            border-bottom: 0;
+            padding: 14px;
         }
-        .clineva-map-card-head {
-            padding: 0 16px;
+        .clineva-map-frame-box {
+            height: 220px;
         }
-        .clineva-map-card-addr {
-            padding: 10px 16px 14px;
-        }
-        .clineva-map-frame {
-            width: 100% !important;
-            height: 260px !important;
-            border-radius: 0;
-        }
-    }
-    @media (max-width: 575px) {
         .clineva-btn-primary,
         .clineva-btn-secondary {
             width: 100%;
@@ -217,15 +202,16 @@
                         </a>
                     </div>
                     
-                    <iframe class="clineva-map-frame" 
-                            src="{{ $siteSettings['google_map_embed'] ?? 'https://maps.google.com/maps?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083&t=&z=15&ie=UTF8&iwloc=&output=embed' }}" 
-                            width="100%"
-                            height="260"
-                            style="width: 100% !important; border: 0; display: block;"
-                            allow="fullscreen"
-                            allowfullscreen="" 
-                            referrerpolicy="no-referrer-when-downgrade">
-                    </iframe>
+                    <div class="clineva-map-frame-box">
+                        <iframe class="clineva-map-frame" 
+                                src="{{ $siteSettings['google_map_embed'] ?? 'https://maps.google.com/maps?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083&t=&z=15&ie=UTF8&iwloc=&output=embed' }}" 
+                                width="100%"
+                                height="220"
+                                allow="fullscreen"
+                                allowfullscreen="" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
 
                     <div class="clineva-map-card-addr" style="margin-top: 10px; font-size: 12px; color: #CBD5E1; line-height: 1.4;">
                         {{ $siteSettings['contact_address'] ?? 'Shop No.: 10, Patidar Complex, Kannawmar Nagar (2), Vikhroli (East), Mumbai 400083' }}
