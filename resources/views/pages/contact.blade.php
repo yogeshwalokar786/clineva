@@ -184,7 +184,18 @@
             <!-- Dynamic Interactive Location Map Widget -->
             <div class="row mt-5">
                 <div class="col-12 wow fadeInUp" data-wow-delay=".3s">
-                    <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 28px; box-shadow: 0 10px 30px rgba(10, 28, 50, 0.05);">
+                    <style>
+                        @media (max-width: 767px) {
+                            .clineva-contact-map-card {
+                                padding: 18px !important;
+                                border-radius: 16px !important;
+                            }
+                            .clineva-contact-map-frame {
+                                height: 260px !important;
+                            }
+                        }
+                    </style>
+                    <div class="clineva-contact-map-card" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 28px; box-shadow: 0 10px 30px rgba(10, 28, 50, 0.05);">
                         <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; margin-bottom: 20px;">
                             <div>
                                 <span style="font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #0077C8; background: #F0F6FB; padding: 4px 12px; border-radius: 999px;">
@@ -202,7 +213,8 @@
                         </div>
 
                         <div style="border-radius: 14px; overflow: hidden; border: 1px solid #E2E8F0; line-height: 0;">
-                            <iframe src="{{ $siteSettings['google_map_embed'] ?? 'https://maps.google.com/maps?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083&t=&z=15&ie=UTF8&iwloc=&output=embed' }}" 
+                            <iframe class="clineva-contact-map-frame"
+                                    src="{{ $siteSettings['google_map_embed'] ?? 'https://maps.google.com/maps?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083&t=&z=15&ie=UTF8&iwloc=&output=embed' }}" 
                                     width="100%" 
                                     height="380" 
                                     style="border:0; width: 100%; display: block;" 

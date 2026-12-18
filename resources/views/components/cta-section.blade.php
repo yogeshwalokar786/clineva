@@ -115,14 +115,35 @@
     }
     @media (max-width: 991px) {
         .clineva-cta-block {
-            padding: 32px 24px;
+            padding: 28px 20px;
             margin: 30px 0;
         }
         .clineva-cta-title {
-            font-size: 25px;
+            font-size: 24px;
         }
         .clineva-map-frame {
-            height: 170px;
+            height: 220px;
+        }
+    }
+    @media (max-width: 575px) {
+        .clineva-cta-block {
+            padding: 24px 16px;
+            border-radius: 16px;
+            margin: 24px 0;
+        }
+        .clineva-cta-title {
+            font-size: 22px;
+        }
+        .clineva-map-card {
+            padding: 12px;
+        }
+        .clineva-map-frame {
+            height: 210px;
+        }
+        .clineva-btn-primary,
+        .clineva-btn-secondary {
+            width: 100%;
+            justify-content: center;
         }
     }
 </style>
@@ -161,7 +182,7 @@
             <!-- Right: Interactive Location & Google Map Widget -->
             <div class="col-lg-5">
                 <div class="clineva-map-card">
-                    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px;">
+                    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 10px;">
                         <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: #38BDF8; letter-spacing: 0.5px;">
                             <i class="icon-map-pin"></i> Research Headquarters
                         </span>

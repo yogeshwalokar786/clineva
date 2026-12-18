@@ -498,6 +498,36 @@
                             padding: 24px 20px !important;
                         }
                     }
+                    @media (max-width: 767px) {
+                        .section-appointmrent.h-1 {
+                            margin-left: 12px !important;
+                            margin-right: 12px !important;
+                        }
+                        .section-appointmrent.h-1 .list-counter {
+                            flex-direction: column !important;
+                            align-items: stretch !important;
+                            padding: 24px 18px !important;
+                            row-gap: 0 !important;
+                            gap: 0 !important;
+                        }
+                        .section-appointmrent.h-1 .list-counter::before {
+                            display: none !important;
+                        }
+                        .section-appointmrent.h-1 .list-counter .counter-item {
+                            max-width: 100% !important;
+                            width: 100% !important;
+                            padding: 0 !important;
+                            text-align: center;
+                        }
+                        .section-appointmrent.h-1 .list-counter .counter-item:first-child {
+                            padding-bottom: 18px !important;
+                            margin-bottom: 18px !important;
+                            border-bottom: 1px solid var(--border);
+                        }
+                        .section-appointmrent.h-1 .list-counter .number-counter {
+                            justify-content: center !important;
+                        }
+                    }
                 </style>
                 <div class="heading-section">
                     <div class="tf-container tf-spacing-3">
