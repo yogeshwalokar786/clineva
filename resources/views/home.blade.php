@@ -690,6 +690,20 @@
 
             @if(isset($teamMembers) && $teamMembers->isNotEmpty())
             <section class="section-team h-1 tf-spacing-2">
+                <style>
+                    .team-nav-group {
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 12px;
+                        margin-top: 28px;
+                    }
+                    @media (min-width: 1150px) {
+                        .team-nav-group.team-nav-desktop-hide {
+                            display: none;
+                        }
+                    }
+                </style>
                 <div class="tf-container">
                     <div class="heading-section mb-70 text-center">
                         <h6 class="sub-title mb-10 text-anime">
@@ -705,6 +719,11 @@
                     <div class="swiper tf-swiper sw-team" data-swiper='{
                         "slidesPerView": 1,
                         "spaceBetween": 10,
+                        "loop": {{ $teamMembers->count() > 4 ? 'true' : 'false' }},
+                        "navigation": {
+                            "nextEl": ".team-next",
+                            "prevEl": ".team-prev"
+                        },
                         "pagination": { "el": ".sw-pagination-team", "clickable": true },
                         "breakpoints": {
                             "575": { "slidesPerView": 2, "slidesPerGroup": 2, "spaceBetween": 0},
@@ -732,6 +751,20 @@
                             @endforeach
                         </div>
                     </div>
+                    @if($teamMembers->count() > 1)
+                    <div class="team-nav-group {{ $teamMembers->count() <= 4 ? 'team-nav-desktop-hide' : '' }}">
+                        <button type="button" class="testi-nav-btn team-prev" aria-label="Previous Team Member">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M19 12H5M12 19l-7-7 7-7"/>
+                            </svg>
+                        </button>
+                        <button type="button" class="testi-nav-btn team-next" aria-label="Next Team Member">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </div>
+                    @endif
                     <div class="sw-pagination-team sw-pagination d-xl-none mt-15 justify-content-center"></div>
                 </div>
             </section>
