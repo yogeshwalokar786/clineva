@@ -187,16 +187,26 @@
                     <style>
                         @media (max-width: 767px) {
                             .clineva-contact-map-card {
-                                padding: 18px !important;
+                                padding: 18px 0 0 !important;
                                 border-radius: 16px !important;
+                                overflow: hidden;
+                            }
+                            .clineva-contact-map-header {
+                                padding: 0 18px;
+                            }
+                            .clineva-contact-map-wrap {
+                                border-radius: 0 !important;
+                                border-left: 0 !important;
+                                border-right: 0 !important;
+                                border-bottom: 0 !important;
                             }
                             .clineva-contact-map-frame {
-                                height: 260px !important;
+                                height: 300px !important;
                             }
                         }
                     </style>
                     <div class="clineva-contact-map-card" style="background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 20px; padding: 28px; box-shadow: 0 10px 30px rgba(10, 28, 50, 0.05);">
-                        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; margin-bottom: 20px;">
+                        <div class="clineva-contact-map-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; margin-bottom: 20px;">
                             <div>
                                 <span style="font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #0077C8; background: #F0F6FB; padding: 4px 12px; border-radius: 999px;">
                                     <i class="icon-location-dot"></i> {{ $siteSettings['cta_location_badge'] ?? 'Vikhroli (East), Mumbai, India' }}
@@ -212,12 +222,13 @@
                             </div>
                         </div>
 
-                        <div style="border-radius: 14px; overflow: hidden; border: 1px solid #E2E8F0; line-height: 0;">
+                        <div class="clineva-contact-map-wrap" style="border-radius: 14px; overflow: hidden; border: 1px solid #E2E8F0; line-height: 0;">
                             <iframe class="clineva-contact-map-frame"
                                     src="{{ $siteSettings['google_map_embed'] ?? 'https://maps.google.com/maps?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083&t=&z=15&ie=UTF8&iwloc=&output=embed' }}" 
                                     width="100%" 
                                     height="380" 
                                     style="border:0; width: 100%; display: block;" 
+                                    allow="fullscreen"
                                     allowfullscreen="" 
                                     loading="lazy" 
                                     referrerpolicy="no-referrer-when-downgrade">

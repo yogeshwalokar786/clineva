@@ -122,24 +122,46 @@
             font-size: 24px;
         }
         .clineva-map-frame {
-            height: 220px;
+            height: 240px;
         }
     }
-    @media (max-width: 575px) {
+    @media (max-width: 767px) {
         .clineva-cta-block {
-            padding: 24px 16px;
+            padding: 24px 0 0;
             border-radius: 16px;
             margin: 24px 0;
+        }
+        .clineva-cta-block .col-lg-7 {
+            padding-left: 16px !important;
+            padding-right: 16px !important;
+        }
+        .clineva-cta-block .col-lg-5 {
+            padding-left: 0 !important;
+            padding-right: 0 !important;
         }
         .clineva-cta-title {
             font-size: 22px;
         }
         .clineva-map-card {
-            padding: 12px;
+            padding: 14px 0 0;
+            border-radius: 0 0 16px 16px;
+            border-left: 0;
+            border-right: 0;
+            border-bottom: 0;
+        }
+        .clineva-map-card-head {
+            padding: 0 16px;
+        }
+        .clineva-map-card-addr {
+            padding: 10px 16px 14px;
         }
         .clineva-map-frame {
-            height: 210px;
+            width: 100% !important;
+            height: 260px;
+            border-radius: 0;
         }
+    }
+    @media (max-width: 575px) {
         .clineva-btn-primary,
         .clineva-btn-secondary {
             width: 100%;
@@ -182,7 +204,7 @@
             <!-- Right: Interactive Location & Google Map Widget -->
             <div class="col-lg-5">
                 <div class="clineva-map-card">
-                    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 10px;">
+                    <div class="clineva-map-card-head" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; margin-bottom: 10px;">
                         <span style="font-size: 11px; font-weight: 700; text-transform: uppercase; color: #38BDF8; letter-spacing: 0.5px;">
                             <i class="icon-map-pin"></i> Research Headquarters
                         </span>
@@ -193,12 +215,14 @@
                     
                     <iframe class="clineva-map-frame" 
                             src="{{ $siteSettings['google_map_embed'] ?? 'https://maps.google.com/maps?q=Shop+No.+10,+Patidar+Complex,+Kannawmar+Nagar+2,+Vikhroli+East,+Mumbai+400083&t=&z=15&ie=UTF8&iwloc=&output=embed' }}" 
+                            width="100%"
+                            allow="fullscreen"
                             allowfullscreen="" 
                             loading="lazy" 
                             referrerpolicy="no-referrer-when-downgrade">
                     </iframe>
 
-                    <div style="margin-top: 10px; font-size: 12px; color: #CBD5E1; line-height: 1.4;">
+                    <div class="clineva-map-card-addr" style="margin-top: 10px; font-size: 12px; color: #CBD5E1; line-height: 1.4;">
                         {{ $siteSettings['contact_address'] ?? 'Shop No.: 10, Patidar Complex, Kannawmar Nagar (2), Vikhroli (East), Mumbai 400083' }}
                     </div>
                 </div>
